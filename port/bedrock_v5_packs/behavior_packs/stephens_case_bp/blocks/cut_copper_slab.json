@@ -1,0 +1,108 @@
+{
+ "format_version": "1.21.80",
+ "minecraft:block": {
+  "description": {
+   "identifier": "stephen:cut_copper_slab",
+   "menu_category": {
+    "category": "construction"
+   },
+   "states": {
+    "stephen:v": [
+     0,
+     1
+    ]
+   }
+  },
+  "components": {
+   "minecraft:light_dampening": 0,
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 1
+   },
+   "minecraft:display_name": "tile.stephen:cut_copper_slab.name",
+   "minecraft:light_emission": 0,
+   "minecraft:geometry": "geometry.stephen.empty",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "stephen_empty",
+     "render_method": "opaque"
+    }
+   },
+   "minecraft:collision_box": {
+    "origin": [
+     -8,
+     2,
+     -8
+    ],
+    "size": [
+     16,
+     14,
+     16
+    ]
+   },
+   "minecraft:selection_box": {
+    "origin": [
+     -8,
+     2,
+     -8
+    ],
+    "size": [
+     16,
+     14,
+     16
+    ]
+   }
+  },
+  "permutations": [
+   {
+    "condition": "q.block_state('stephen:v') == 0",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.cut_copper_slab_0",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_eattable1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_eattable2",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_eattable1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       2,
+       -8
+      ],
+      "size": [
+       16,
+       14,
+       16
+      ]
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       2,
+       -8
+      ],
+      "size": [
+       16,
+       14,
+       16
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

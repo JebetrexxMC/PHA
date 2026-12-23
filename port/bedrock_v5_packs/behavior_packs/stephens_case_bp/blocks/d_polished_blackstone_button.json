@@ -1,0 +1,441 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:block": {
+  "description": {
+   "identifier": "stephen:d_polished_blackstone_button",
+   "menu_category": {
+    "category": "construction"
+   },
+   "states": {
+    "stephen:v": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  },
+  "components": {
+   "minecraft:light_dampening": 0,
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 1
+   },
+   "minecraft:display_name": "tile.stephen:d_polished_blackstone_button.name",
+   "minecraft:light_emission": 0,
+   "minecraft:geometry": "geometry.stephen.empty",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "stephen_empty",
+     "render_method": "alpha_test"
+    }
+   },
+   "minecraft:collision_box": false,
+   "minecraft:selection_box": {
+    "origin": [
+     -8,
+     0,
+     -8
+    ],
+    "size": [
+     16,
+     16,
+     16
+    ]
+   }
+  },
+  "permutations": [
+   {
+    "condition": "q.block_state('stephen:v') == 0",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_polished_blackstone_button_0",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -7
+      ],
+      "size": [
+       16,
+       1,
+       14
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 1",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_polished_blackstone_button_1",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -7,
+       0,
+       -8
+      ],
+      "size": [
+       14,
+       1,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 2",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_polished_blackstone_button_2",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -7
+      ],
+      "size": [
+       16,
+       1,
+       14
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 3",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_polished_blackstone_button_3",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -7,
+       0,
+       -8
+      ],
+      "size": [
+       14,
+       1,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 4",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_polished_blackstone_button_4",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       1,
+       7
+      ],
+      "size": [
+       16,
+       14,
+       1
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 5",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_polished_blackstone_button_5",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       1,
+       -8
+      ],
+      "size": [
+       1,
+       14,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 6",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_polished_blackstone_button_6",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       1,
+       -8
+      ],
+      "size": [
+       16,
+       14,
+       1
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 7",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_polished_blackstone_button_7",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       7,
+       1,
+       -8
+      ],
+      "size": [
+       1,
+       14,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 8",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_polished_blackstone_button_8",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       15,
+       -7
+      ],
+      "size": [
+       16,
+       1,
+       14
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 9",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_polished_blackstone_button_9",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -7,
+       15,
+       -8
+      ],
+      "size": [
+       14,
+       1,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 10",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_polished_blackstone_button_10",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       15,
+       -7
+      ],
+      "size": [
+       16,
+       1,
+       14
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 11",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_polished_blackstone_button_11",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_wood",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -7,
+       15,
+       -8
+      ],
+      "size": [
+       14,
+       1,
+       16
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

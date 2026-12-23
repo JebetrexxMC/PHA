@@ -1,0 +1,106 @@
+{
+ "format_version": "1.12.0",
+ "minecraft:geometry": [
+  {
+   "description": {
+    "identifier": "geometry.stephen.hand_flower_banner_pattern",
+    "texture_width": 16,
+    "texture_height": 16,
+    "visible_bounds_width": 4,
+    "visible_bounds_height": 4,
+    "visible_bounds_offset": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "bones": [
+    {
+     "name": "rightarm",
+     "pivot": [
+      -5,
+      22,
+      0
+     ]
+    },
+    {
+     "name": "hd_0",
+     "pivot": [
+      -6,
+      15,
+      1
+     ],
+     "parent": "rightarm",
+     "rotation": [
+      -90,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "hd_1",
+     "pivot": [
+      -6,
+      15,
+      1
+     ],
+     "parent": "hd_0"
+    },
+    {
+     "name": "hd_2",
+     "pivot": [
+      -6,
+      15,
+      1
+     ],
+     "parent": "hd_1"
+    },
+    {
+     "name": "hd_c",
+     "pivot": [
+      -6,
+      15,
+      1
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -10.4,
+        10.6,
+        0.725
+       ],
+       "size": [
+        8.8,
+        8.799999999999999,
+        0.5499999999999999
+       ],
+       "uv": {
+        "south": {
+         "uv": [
+          16,
+          0
+         ],
+         "uv_size": [
+          -16,
+          16
+         ]
+        },
+        "north": {
+         "uv": [
+          0,
+          0
+         ],
+         "uv_size": [
+          16,
+          16
+         ]
+        }
+       }
+      }
+     ],
+     "parent": "hd_2"
+    }
+   ]
+  }
+ ]
+}

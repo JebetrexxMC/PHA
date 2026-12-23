@@ -1,0 +1,700 @@
+{
+ "format_version": "1.10.0",
+ "render_controllers": {
+  "controller.render.stephen.stand_body": {
+   "geometry": "Geometry.body",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Texture.stand"
+   ],
+   "part_visibility": [
+    {
+     "*": true
+    },
+    {
+     "leftarm": "math.mod(math.floor(q.property('stephen:flags') / 4), 2) == 1"
+    },
+    {
+     "rightarm": "math.mod(math.floor(q.property('stephen:flags') / 4), 2) == 1"
+    },
+    {
+     "baseplate": "math.mod(math.floor(q.property('stephen:flags') / 8), 2) == 0"
+    }
+   ]
+  },
+  "controller.render.stephen.armor_head": {
+   "arrays": {
+    "textures": {
+     "Array.t": [
+      "Texture.a0_diamond_1",
+      "Texture.a1_iron_1",
+      "Texture.a2_gold_1",
+      "Texture.a3_chainmail_1",
+      "Texture.a4_leather_1",
+      "Texture.a5_netherite_1"
+     ]
+    }
+   },
+   "geometry": "Geometry.armor_head",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Array.t[q.property('stephen:helm') - 1]"
+   ]
+  },
+  "controller.render.stephen.armor_chest": {
+   "arrays": {
+    "textures": {
+     "Array.t": [
+      "Texture.a0_diamond_1",
+      "Texture.a1_iron_1",
+      "Texture.a2_gold_1",
+      "Texture.a3_chainmail_1",
+      "Texture.a4_leather_1",
+      "Texture.a5_netherite_1"
+     ]
+    }
+   },
+   "geometry": "Geometry.armor_chest",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Array.t[q.property('stephen:chest') - 1]"
+   ]
+  },
+  "controller.render.stephen.armor_legs": {
+   "arrays": {
+    "textures": {
+     "Array.t": [
+      "Texture.a0_diamond_2",
+      "Texture.a1_iron_2",
+      "Texture.a2_gold_2",
+      "Texture.a3_chainmail_2",
+      "Texture.a4_leather_2",
+      "Texture.a5_netherite_2"
+     ]
+    }
+   },
+   "geometry": "Geometry.armor_legs",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Array.t[q.property('stephen:legs') - 1]"
+   ]
+  },
+  "controller.render.stephen.armor_feet": {
+   "arrays": {
+    "textures": {
+     "Array.t": [
+      "Texture.a0_diamond_1",
+      "Texture.a1_iron_1",
+      "Texture.a2_gold_1",
+      "Texture.a3_chainmail_1",
+      "Texture.a4_leather_1",
+      "Texture.a5_netherite_1"
+     ]
+    }
+   },
+   "geometry": "Geometry.armor_feet",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Array.t[q.property('stephen:feet') - 1]"
+   ]
+  },
+  "controller.render.stephen.head_model": {
+   "arrays": {
+    "geometries": {
+     "Array.g": [
+      "Geometry.h_2floor_door",
+      "Geometry.h_barndoor",
+      "Geometry.h_barndoorclosed",
+      "Geometry.h_basementdoor",
+      "Geometry.h_black",
+      "Geometry.h_book",
+      "Geometry.h_boots",
+      "Geometry.h_bracelet",
+      "Geometry.h_camera",
+      "Geometry.h_carved_pumpkin",
+      "Geometry.h_deadboy",
+      "Geometry.h_deadgirl",
+      "Geometry.h_deadgirl2",
+      "Geometry.h_deadmonster",
+      "Geometry.h_firstaid",
+      "Geometry.h_flower_banner_pattern",
+      "Geometry.h_housedoor",
+      "Geometry.h_jack",
+      "Geometry.h_jackblood1",
+      "Geometry.h_jackblood2",
+      "Geometry.h_jackblood3",
+      "Geometry.h_jackdrive1",
+      "Geometry.h_jackdrive2",
+      "Geometry.h_jackdrive3",
+      "Geometry.h_jackdrive4",
+      "Geometry.h_killhouse_door",
+      "Geometry.h_letter",
+      "Geometry.h_monster1",
+      "Geometry.h_monster2",
+      "Geometry.h_poisonjar",
+      "Geometry.h_sewersdoor",
+      "Geometry.h_silodoor",
+      "Geometry.h_stone_sword",
+      "Geometry.h_teddy_bear",
+      "Geometry.h_tripwire_hook",
+      "Geometry.h_tutorial"
+     ]
+    },
+    "textures": {
+     "Array.t": [
+      "Texture.h_2floor_door",
+      "Texture.h_barndoor",
+      "Texture.h_barndoorclosed",
+      "Texture.h_basementdoor",
+      "Texture.h_black",
+      "Texture.h_book",
+      "Texture.h_boots",
+      "Texture.h_bracelet",
+      "Texture.h_camera",
+      "Texture.h_carved_pumpkin",
+      "Texture.h_deadboy",
+      "Texture.h_deadgirl",
+      "Texture.h_deadgirl2",
+      "Texture.h_deadmonster",
+      "Texture.h_firstaid",
+      "Texture.h_flower_banner_pattern",
+      "Texture.h_housedoor",
+      "Texture.h_jack",
+      "Texture.h_jackblood1",
+      "Texture.h_jackblood2",
+      "Texture.h_jackblood3",
+      "Texture.h_jackdrive1",
+      "Texture.h_jackdrive2",
+      "Texture.h_jackdrive3",
+      "Texture.h_jackdrive4",
+      "Texture.h_killhouse_door",
+      "Texture.h_letter",
+      "Texture.h_monster1",
+      "Texture.h_monster2",
+      "Texture.h_poisonjar",
+      "Texture.h_sewersdoor",
+      "Texture.h_silodoor",
+      "Texture.h_stone_sword",
+      "Texture.h_teddy_bear",
+      "Texture.h_tripwire_hook",
+      "Texture.h_tutorial"
+     ]
+    }
+   },
+   "geometry": "Array.g[q.property('stephen:head') - 1]",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Array.t[q.property('stephen:head') - 1]"
+   ]
+  },
+  "controller.render.stephen.head_player": {
+   "geometry": "Geometry.player_head",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Texture.steve"
+   ]
+  },
+  "controller.render.stephen.hand_model": {
+   "arrays": {
+    "geometries": {
+     "Array.g": [
+      "Geometry.i_2floor_door",
+      "Geometry.i_barndoor",
+      "Geometry.i_barndoorclosed",
+      "Geometry.i_basementdoor",
+      "Geometry.i_black",
+      "Geometry.i_book",
+      "Geometry.i_boots",
+      "Geometry.i_bracelet",
+      "Geometry.i_camera",
+      "Geometry.i_carved_pumpkin",
+      "Geometry.i_deadboy",
+      "Geometry.i_deadgirl",
+      "Geometry.i_deadgirl2",
+      "Geometry.i_deadmonster",
+      "Geometry.i_firstaid",
+      "Geometry.i_flower_banner_pattern",
+      "Geometry.i_housedoor",
+      "Geometry.i_jack",
+      "Geometry.i_jackblood1",
+      "Geometry.i_jackblood2",
+      "Geometry.i_jackblood3",
+      "Geometry.i_jackdrive1",
+      "Geometry.i_jackdrive2",
+      "Geometry.i_jackdrive3",
+      "Geometry.i_jackdrive4",
+      "Geometry.i_killhouse_door",
+      "Geometry.i_letter",
+      "Geometry.i_monster1",
+      "Geometry.i_monster2",
+      "Geometry.i_poisonjar",
+      "Geometry.i_sewersdoor",
+      "Geometry.i_silodoor",
+      "Geometry.i_stone_sword",
+      "Geometry.i_teddy_bear",
+      "Geometry.i_tripwire_hook",
+      "Geometry.i_tutorial"
+     ]
+    },
+    "textures": {
+     "Array.t": [
+      "Texture.i_2floor_door",
+      "Texture.i_barndoor",
+      "Texture.i_barndoorclosed",
+      "Texture.i_basementdoor",
+      "Texture.i_black",
+      "Texture.i_book",
+      "Texture.i_boots",
+      "Texture.i_bracelet",
+      "Texture.i_camera",
+      "Texture.i_carved_pumpkin",
+      "Texture.i_deadboy",
+      "Texture.i_deadgirl",
+      "Texture.i_deadgirl2",
+      "Texture.i_deadmonster",
+      "Texture.i_firstaid",
+      "Texture.i_flower_banner_pattern",
+      "Texture.i_housedoor",
+      "Texture.i_jack",
+      "Texture.i_jackblood1",
+      "Texture.i_jackblood2",
+      "Texture.i_jackblood3",
+      "Texture.i_jackdrive1",
+      "Texture.i_jackdrive2",
+      "Texture.i_jackdrive3",
+      "Texture.i_jackdrive4",
+      "Texture.i_killhouse_door",
+      "Texture.i_letter",
+      "Texture.i_monster1",
+      "Texture.i_monster2",
+      "Texture.i_poisonjar",
+      "Texture.i_sewersdoor",
+      "Texture.i_silodoor",
+      "Texture.i_stone_sword",
+      "Texture.i_teddy_bear",
+      "Texture.i_tripwire_hook",
+      "Texture.i_tutorial"
+     ]
+    }
+   },
+   "geometry": "Array.g[q.property('stephen:hand') - 1]",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Array.t[q.property('stephen:hand') - 1]"
+   ]
+  },
+  "controller.render.stephen.stand_body_lit": {
+   "geometry": "Geometry.body",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Texture.stand"
+   ],
+   "part_visibility": [
+    {
+     "*": true
+    },
+    {
+     "leftarm": "math.mod(math.floor(q.property('stephen:flags') / 4), 2) == 1"
+    },
+    {
+     "rightarm": "math.mod(math.floor(q.property('stephen:flags') / 4), 2) == 1"
+    },
+    {
+     "baseplate": "math.mod(math.floor(q.property('stephen:flags') / 8), 2) == 0"
+    }
+   ],
+   "ignore_lighting": true,
+   "overlay_color": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": "math.clamp(1.0 - (0.12 + 0.88 * math.pow((q.property('stephen:lit') - 1) / 15.0, 1.25)), 0.0, 0.9)"
+   }
+  },
+  "controller.render.stephen.armor_head_lit": {
+   "arrays": {
+    "textures": {
+     "Array.t": [
+      "Texture.a0_diamond_1",
+      "Texture.a1_iron_1",
+      "Texture.a2_gold_1",
+      "Texture.a3_chainmail_1",
+      "Texture.a4_leather_1",
+      "Texture.a5_netherite_1"
+     ]
+    }
+   },
+   "geometry": "Geometry.armor_head",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Array.t[q.property('stephen:helm') - 1]"
+   ],
+   "ignore_lighting": true,
+   "overlay_color": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": "math.clamp(1.0 - (0.12 + 0.88 * math.pow((q.property('stephen:lit') - 1) / 15.0, 1.25)), 0.0, 0.9)"
+   }
+  },
+  "controller.render.stephen.armor_chest_lit": {
+   "arrays": {
+    "textures": {
+     "Array.t": [
+      "Texture.a0_diamond_1",
+      "Texture.a1_iron_1",
+      "Texture.a2_gold_1",
+      "Texture.a3_chainmail_1",
+      "Texture.a4_leather_1",
+      "Texture.a5_netherite_1"
+     ]
+    }
+   },
+   "geometry": "Geometry.armor_chest",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Array.t[q.property('stephen:chest') - 1]"
+   ],
+   "ignore_lighting": true,
+   "overlay_color": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": "math.clamp(1.0 - (0.12 + 0.88 * math.pow((q.property('stephen:lit') - 1) / 15.0, 1.25)), 0.0, 0.9)"
+   }
+  },
+  "controller.render.stephen.armor_legs_lit": {
+   "arrays": {
+    "textures": {
+     "Array.t": [
+      "Texture.a0_diamond_2",
+      "Texture.a1_iron_2",
+      "Texture.a2_gold_2",
+      "Texture.a3_chainmail_2",
+      "Texture.a4_leather_2",
+      "Texture.a5_netherite_2"
+     ]
+    }
+   },
+   "geometry": "Geometry.armor_legs",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Array.t[q.property('stephen:legs') - 1]"
+   ],
+   "ignore_lighting": true,
+   "overlay_color": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": "math.clamp(1.0 - (0.12 + 0.88 * math.pow((q.property('stephen:lit') - 1) / 15.0, 1.25)), 0.0, 0.9)"
+   }
+  },
+  "controller.render.stephen.armor_feet_lit": {
+   "arrays": {
+    "textures": {
+     "Array.t": [
+      "Texture.a0_diamond_1",
+      "Texture.a1_iron_1",
+      "Texture.a2_gold_1",
+      "Texture.a3_chainmail_1",
+      "Texture.a4_leather_1",
+      "Texture.a5_netherite_1"
+     ]
+    }
+   },
+   "geometry": "Geometry.armor_feet",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Array.t[q.property('stephen:feet') - 1]"
+   ],
+   "ignore_lighting": true,
+   "overlay_color": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": "math.clamp(1.0 - (0.12 + 0.88 * math.pow((q.property('stephen:lit') - 1) / 15.0, 1.25)), 0.0, 0.9)"
+   }
+  },
+  "controller.render.stephen.head_model_lit": {
+   "arrays": {
+    "geometries": {
+     "Array.g": [
+      "Geometry.h_2floor_door",
+      "Geometry.h_barndoor",
+      "Geometry.h_barndoorclosed",
+      "Geometry.h_basementdoor",
+      "Geometry.h_black",
+      "Geometry.h_book",
+      "Geometry.h_boots",
+      "Geometry.h_bracelet",
+      "Geometry.h_camera",
+      "Geometry.h_carved_pumpkin",
+      "Geometry.h_deadboy",
+      "Geometry.h_deadgirl",
+      "Geometry.h_deadgirl2",
+      "Geometry.h_deadmonster",
+      "Geometry.h_firstaid",
+      "Geometry.h_flower_banner_pattern",
+      "Geometry.h_housedoor",
+      "Geometry.h_jack",
+      "Geometry.h_jackblood1",
+      "Geometry.h_jackblood2",
+      "Geometry.h_jackblood3",
+      "Geometry.h_jackdrive1",
+      "Geometry.h_jackdrive2",
+      "Geometry.h_jackdrive3",
+      "Geometry.h_jackdrive4",
+      "Geometry.h_killhouse_door",
+      "Geometry.h_letter",
+      "Geometry.h_monster1",
+      "Geometry.h_monster2",
+      "Geometry.h_poisonjar",
+      "Geometry.h_sewersdoor",
+      "Geometry.h_silodoor",
+      "Geometry.h_stone_sword",
+      "Geometry.h_teddy_bear",
+      "Geometry.h_tripwire_hook",
+      "Geometry.h_tutorial"
+     ]
+    },
+    "textures": {
+     "Array.t": [
+      "Texture.h_2floor_door",
+      "Texture.h_barndoor",
+      "Texture.h_barndoorclosed",
+      "Texture.h_basementdoor",
+      "Texture.h_black",
+      "Texture.h_book",
+      "Texture.h_boots",
+      "Texture.h_bracelet",
+      "Texture.h_camera",
+      "Texture.h_carved_pumpkin",
+      "Texture.h_deadboy",
+      "Texture.h_deadgirl",
+      "Texture.h_deadgirl2",
+      "Texture.h_deadmonster",
+      "Texture.h_firstaid",
+      "Texture.h_flower_banner_pattern",
+      "Texture.h_housedoor",
+      "Texture.h_jack",
+      "Texture.h_jackblood1",
+      "Texture.h_jackblood2",
+      "Texture.h_jackblood3",
+      "Texture.h_jackdrive1",
+      "Texture.h_jackdrive2",
+      "Texture.h_jackdrive3",
+      "Texture.h_jackdrive4",
+      "Texture.h_killhouse_door",
+      "Texture.h_letter",
+      "Texture.h_monster1",
+      "Texture.h_monster2",
+      "Texture.h_poisonjar",
+      "Texture.h_sewersdoor",
+      "Texture.h_silodoor",
+      "Texture.h_stone_sword",
+      "Texture.h_teddy_bear",
+      "Texture.h_tripwire_hook",
+      "Texture.h_tutorial"
+     ]
+    }
+   },
+   "geometry": "Array.g[q.property('stephen:head') - 1]",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Array.t[q.property('stephen:head') - 1]"
+   ],
+   "ignore_lighting": true,
+   "overlay_color": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": "math.clamp(1.0 - (0.12 + 0.88 * math.pow((q.property('stephen:lit') - 1) / 15.0, 1.25)), 0.0, 0.9)"
+   }
+  },
+  "controller.render.stephen.head_player_lit": {
+   "geometry": "Geometry.player_head",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Texture.steve"
+   ],
+   "ignore_lighting": true,
+   "overlay_color": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": "math.clamp(1.0 - (0.12 + 0.88 * math.pow((q.property('stephen:lit') - 1) / 15.0, 1.25)), 0.0, 0.9)"
+   }
+  },
+  "controller.render.stephen.hand_model_lit": {
+   "arrays": {
+    "geometries": {
+     "Array.g": [
+      "Geometry.i_2floor_door",
+      "Geometry.i_barndoor",
+      "Geometry.i_barndoorclosed",
+      "Geometry.i_basementdoor",
+      "Geometry.i_black",
+      "Geometry.i_book",
+      "Geometry.i_boots",
+      "Geometry.i_bracelet",
+      "Geometry.i_camera",
+      "Geometry.i_carved_pumpkin",
+      "Geometry.i_deadboy",
+      "Geometry.i_deadgirl",
+      "Geometry.i_deadgirl2",
+      "Geometry.i_deadmonster",
+      "Geometry.i_firstaid",
+      "Geometry.i_flower_banner_pattern",
+      "Geometry.i_housedoor",
+      "Geometry.i_jack",
+      "Geometry.i_jackblood1",
+      "Geometry.i_jackblood2",
+      "Geometry.i_jackblood3",
+      "Geometry.i_jackdrive1",
+      "Geometry.i_jackdrive2",
+      "Geometry.i_jackdrive3",
+      "Geometry.i_jackdrive4",
+      "Geometry.i_killhouse_door",
+      "Geometry.i_letter",
+      "Geometry.i_monster1",
+      "Geometry.i_monster2",
+      "Geometry.i_poisonjar",
+      "Geometry.i_sewersdoor",
+      "Geometry.i_silodoor",
+      "Geometry.i_stone_sword",
+      "Geometry.i_teddy_bear",
+      "Geometry.i_tripwire_hook",
+      "Geometry.i_tutorial"
+     ]
+    },
+    "textures": {
+     "Array.t": [
+      "Texture.i_2floor_door",
+      "Texture.i_barndoor",
+      "Texture.i_barndoorclosed",
+      "Texture.i_basementdoor",
+      "Texture.i_black",
+      "Texture.i_book",
+      "Texture.i_boots",
+      "Texture.i_bracelet",
+      "Texture.i_camera",
+      "Texture.i_carved_pumpkin",
+      "Texture.i_deadboy",
+      "Texture.i_deadgirl",
+      "Texture.i_deadgirl2",
+      "Texture.i_deadmonster",
+      "Texture.i_firstaid",
+      "Texture.i_flower_banner_pattern",
+      "Texture.i_housedoor",
+      "Texture.i_jack",
+      "Texture.i_jackblood1",
+      "Texture.i_jackblood2",
+      "Texture.i_jackblood3",
+      "Texture.i_jackdrive1",
+      "Texture.i_jackdrive2",
+      "Texture.i_jackdrive3",
+      "Texture.i_jackdrive4",
+      "Texture.i_killhouse_door",
+      "Texture.i_letter",
+      "Texture.i_monster1",
+      "Texture.i_monster2",
+      "Texture.i_poisonjar",
+      "Texture.i_sewersdoor",
+      "Texture.i_silodoor",
+      "Texture.i_stone_sword",
+      "Texture.i_teddy_bear",
+      "Texture.i_tripwire_hook",
+      "Texture.i_tutorial"
+     ]
+    }
+   },
+   "geometry": "Array.g[q.property('stephen:hand') - 1]",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Array.t[q.property('stephen:hand') - 1]"
+   ],
+   "ignore_lighting": true,
+   "overlay_color": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": "math.clamp(1.0 - (0.12 + 0.88 * math.pow((q.property('stephen:lit') - 1) / 15.0, 1.25)), 0.0, 0.9)"
+   }
+  },
+  "controller.render.stephen.anchor": {
+   "geometry": "Geometry.anchor",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Texture.clear"
+   ]
+  }
+ }
+}

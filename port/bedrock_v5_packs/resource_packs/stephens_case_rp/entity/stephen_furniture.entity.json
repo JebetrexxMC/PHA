@@ -1,0 +1,71 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "stephen:furniture",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "t00": "textures/stephen/furniture/furn_0",
+    "t01": "textures/stephen/furniture/furn_1",
+    "t02": "textures/stephen/furniture/furn_2",
+    "t03": "textures/stephen/furniture/furn_3",
+    "t04": "textures/stephen/furniture/furn_4",
+    "t05": "textures/stephen/furniture/furn_5",
+    "t06": "textures/stephen/furniture/furn_6",
+    "t07": "textures/stephen/furniture/furn_7",
+    "t08": "textures/stephen/furniture/furn_8",
+    "t09": "textures/stephen/furniture/furn_9",
+    "t10": "textures/stephen/furniture/furn_10",
+    "t11": "textures/stephen/furniture/furn_11",
+    "t12": "textures/stephen/furniture/furn_12",
+    "t13": "textures/stephen/furniture/furn_13",
+    "t14": "textures/stephen/furniture/furn_14",
+    "t15": "textures/stephen/furniture/furn_15",
+    "t16": "textures/stephen/furniture/furn_16",
+    "t17": "textures/stephen/furniture/furn_17",
+    "t18": "textures/stephen/furniture/furn_18",
+    "t19": "textures/stephen/furniture/furn_19",
+    "t20": "textures/stephen/furniture/latch",
+    "t21": "textures/stephen/furniture/latch",
+    "t22": "textures/stephen/furniture/latch",
+    "t23": "textures/stephen/furniture/latch"
+   },
+   "geometry": {
+    "g00": "geometry.stephen.furn_0",
+    "g01": "geometry.stephen.furn_1",
+    "g02": "geometry.stephen.furn_2",
+    "g03": "geometry.stephen.furn_3",
+    "g04": "geometry.stephen.furn_4",
+    "g05": "geometry.stephen.furn_5",
+    "g06": "geometry.stephen.furn_6",
+    "g07": "geometry.stephen.furn_7",
+    "g08": "geometry.stephen.furn_8",
+    "g09": "geometry.stephen.furn_9",
+    "g10": "geometry.stephen.furn_10",
+    "g11": "geometry.stephen.furn_11",
+    "g12": "geometry.stephen.furn_12",
+    "g13": "geometry.stephen.furn_13",
+    "g14": "geometry.stephen.furn_14",
+    "g15": "geometry.stephen.furn_15",
+    "g16": "geometry.stephen.furn_16",
+    "g17": "geometry.stephen.furn_17",
+    "g18": "geometry.stephen.furn_18",
+    "g19": "geometry.stephen.furn_19",
+    "g20": "geometry.stephen.furn_20",
+    "g21": "geometry.stephen.furn_21",
+    "g22": "geometry.stephen.furn_22",
+    "g23": "geometry.stephen.furn_23"
+   },
+   "render_controllers": [
+    {
+     "controller.render.stephen.furniture": "(true) && q.property('stephen:lit') == 0"
+    },
+    {
+     "controller.render.stephen.furniture_lit": "(true) && q.property('stephen:lit') > 0"
+    }
+   ]
+  }
+ }
+}

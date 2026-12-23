@@ -1,0 +1,177 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:block": {
+  "description": {
+   "identifier": "stephen:d_oak_button",
+   "menu_category": {
+    "category": "construction"
+   },
+   "states": {
+    "stephen:v": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  "components": {
+   "minecraft:light_dampening": 0,
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 1
+   },
+   "minecraft:display_name": "tile.stephen:d_oak_button.name",
+   "minecraft:light_emission": 0,
+   "minecraft:geometry": "geometry.stephen.empty",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "stephen_empty",
+     "render_method": "alpha_test"
+    }
+   },
+   "minecraft:collision_box": false,
+   "minecraft:selection_box": {
+    "origin": [
+     -8,
+     0,
+     -8
+    ],
+    "size": [
+     16,
+     16,
+     16
+    ]
+   }
+  },
+  "permutations": [
+   {
+    "condition": "q.block_state('stephen:v') == 0",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_oak_button_0",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_gray_stained_glass",
+       "render_method": "alpha_test",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_gray_stained_glass",
+       "render_method": "alpha_test",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -7.16478
+      ],
+      "size": [
+       14.27375,
+       1,
+       15.16478
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 1",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_oak_button_1",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_gray_stained_glass",
+       "render_method": "alpha_test",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_gray_stained_glass",
+       "render_method": "alpha_test",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       15.16478,
+       1,
+       14.27375
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 2",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_oak_button_2",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_gray_stained_glass",
+       "render_method": "alpha_test",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_gray_stained_glass",
+       "render_method": "alpha_test",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -6.27375,
+       0,
+       -8
+      ],
+      "size": [
+       14.27375,
+       1,
+       15.16478
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 3",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_oak_button_3",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_gray_stained_glass",
+       "render_method": "alpha_test",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_gray_stained_glass",
+       "render_method": "alpha_test",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -7.16478,
+       0,
+       -6.27375
+      ],
+      "size": [
+       15.16478,
+       1,
+       14.27375
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "materials": {
+  "version": "1.0.0",
+  "stephen_outline:entity_alphatest": {
+   "+states": [
+    "InvertCulling"
+   ],
+   "-states": [
+    "DisableCulling"
+   ],
+   "-defines": [
+    "FANCY"
+   ]
+  }
+ }
+}

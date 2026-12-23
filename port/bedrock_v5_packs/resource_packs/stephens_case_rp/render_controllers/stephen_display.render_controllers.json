@@ -1,0 +1,152 @@
+{
+ "format_version": "1.10.0",
+ "render_controllers": {
+  "controller.render.stephen.display": {
+   "arrays": {
+    "geometries": {
+     "Array.g": [
+      "Geometry.f_2floor_door",
+      "Geometry.f_barndoor",
+      "Geometry.f_barndoorclosed",
+      "Geometry.f_basementdoor",
+      "Geometry.f_black",
+      "Geometry.f_book",
+      "Geometry.f_boots",
+      "Geometry.f_bracelet",
+      "Geometry.f_camera",
+      "Geometry.f_carved_pumpkin",
+      "Geometry.f_deadboy",
+      "Geometry.f_deadgirl",
+      "Geometry.f_deadgirl2",
+      "Geometry.f_deadmonster",
+      "Geometry.f_firstaid",
+      "Geometry.f_flower_banner_pattern",
+      "Geometry.f_housedoor",
+      "Geometry.f_jack",
+      "Geometry.f_jackblood1",
+      "Geometry.f_jackblood2",
+      "Geometry.f_jackblood3",
+      "Geometry.f_jackdrive1",
+      "Geometry.f_jackdrive2",
+      "Geometry.f_jackdrive3",
+      "Geometry.f_jackdrive4",
+      "Geometry.f_killhouse_door",
+      "Geometry.f_letter",
+      "Geometry.f_monster1",
+      "Geometry.f_monster2",
+      "Geometry.f_poisonjar",
+      "Geometry.f_sewersdoor",
+      "Geometry.f_silodoor",
+      "Geometry.f_stone_sword",
+      "Geometry.f_teddy_bear",
+      "Geometry.f_tripwire_hook",
+      "Geometry.f_tutorial"
+     ]
+    },
+    "textures": {
+     "Array.t": [
+      "Texture.f_2floor_door",
+      "Texture.f_barndoor",
+      "Texture.f_barndoorclosed",
+      "Texture.f_basementdoor",
+      "Texture.f_black",
+      "Texture.f_book",
+      "Texture.f_boots",
+      "Texture.f_bracelet",
+      "Texture.f_camera",
+      "Texture.f_carved_pumpkin",
+      "Texture.f_deadboy",
+      "Texture.f_deadgirl",
+      "Texture.f_deadgirl2",
+      "Texture.f_deadmonster",
+      "Texture.f_firstaid",
+      "Texture.f_flower_banner_pattern",
+      "Texture.f_housedoor",
+      "Texture.f_jack",
+      "Texture.f_jackblood1",
+      "Texture.f_jackblood2",
+      "Texture.f_jackblood3",
+      "Texture.f_jackdrive1",
+      "Texture.f_jackdrive2",
+      "Texture.f_jackdrive3",
+      "Texture.f_jackdrive4",
+      "Texture.f_killhouse_door",
+      "Texture.f_letter",
+      "Texture.f_monster1",
+      "Texture.f_monster2",
+      "Texture.f_poisonjar",
+      "Texture.f_sewersdoor",
+      "Texture.f_silodoor",
+      "Texture.f_stone_sword",
+      "Texture.f_teddy_bear",
+      "Texture.f_tripwire_hook",
+      "Texture.f_tutorial"
+     ]
+    }
+   },
+   "geometry": "Array.g[q.property('stephen:item') - 1]",
+   "materials": [
+    {
+     "*": "q.property('stephen:glow') ? Material.glow : Material.default"
+    }
+   ],
+   "textures": [
+    "Array.t[q.property('stephen:item') - 1]"
+   ]
+  },
+  "controller.render.stephen.display_outline": {
+   "arrays": {
+    "geometries": {
+     "Array.g": [
+      "Geometry.o_2floor_door",
+      "Geometry.o_barndoor",
+      "Geometry.o_barndoorclosed",
+      "Geometry.o_basementdoor",
+      "Geometry.o_black",
+      "Geometry.o_book",
+      "Geometry.o_boots",
+      "Geometry.o_bracelet",
+      "Geometry.o_camera",
+      "Geometry.o_carved_pumpkin",
+      "Geometry.o_deadboy",
+      "Geometry.o_deadgirl",
+      "Geometry.o_deadgirl2",
+      "Geometry.o_deadmonster",
+      "Geometry.o_firstaid",
+      "Geometry.o_flower_banner_pattern",
+      "Geometry.o_housedoor",
+      "Geometry.o_jack",
+      "Geometry.o_jackblood1",
+      "Geometry.o_jackblood2",
+      "Geometry.o_jackblood3",
+      "Geometry.o_jackdrive1",
+      "Geometry.o_jackdrive2",
+      "Geometry.o_jackdrive3",
+      "Geometry.o_jackdrive4",
+      "Geometry.o_killhouse_door",
+      "Geometry.o_letter",
+      "Geometry.o_monster1",
+      "Geometry.o_monster2",
+      "Geometry.o_poisonjar",
+      "Geometry.o_sewersdoor",
+      "Geometry.o_silodoor",
+      "Geometry.o_stone_sword",
+      "Geometry.o_teddy_bear",
+      "Geometry.o_tripwire_hook",
+      "Geometry.o_tutorial"
+     ]
+    }
+   },
+   "geometry": "Array.g[q.property('stephen:item') - 1]",
+   "materials": [
+    {
+     "*": "Material.outline"
+    }
+   ],
+   "textures": [
+    "Texture.outline"
+   ],
+   "ignore_lighting": true
+  }
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:entity": {
+  "description": {
+   "identifier": "stephen:display",
+   "is_spawnable": false,
+   "is_summonable": true,
+   "properties": {
+    "stephen:item": {
+     "type": "int",
+     "range": [
+      0,
+      255
+     ],
+     "default": 0,
+     "client_sync": true
+    },
+    "stephen:rot": {
+     "type": "int",
+     "range": [
+      0,
+      7
+     ],
+     "default": 0,
+     "client_sync": true
+    },
+    "stephen:pitch": {
+     "type": "float",
+     "range": [
+      -360.0,
+      360.0
+     ],
+     "default": 0.0,
+     "client_sync": true
+    },
+    "stephen:yaw": {
+     "type": "float",
+     "range": [
+      -360.0,
+      360.0
+     ],
+     "default": 0.0,
+     "client_sync": true
+    },
+    "stephen:glow": {
+     "type": "bool",
+     "default": false,
+     "client_sync": true
+    },
+    "stephen:look": {
+     "type": "bool",
+     "default": false,
+     "client_sync": true
+    }
+   }
+  },
+  "components": {
+   "minecraft:physics": {
+    "has_gravity": false,
+    "has_collision": false
+   },
+   "minecraft:pushable": {
+    "is_pushable": false,
+    "is_pushable_by_piston": false
+   },
+   "minecraft:damage_sensor": {
+    "triggers": [
+     {
+      "cause": "all",
+      "deals_damage": "no"
+     }
+    ]
+   },
+   "minecraft:collision_box": {
+    "width": 0.15,
+    "height": 0.1
+   },
+   "minecraft:knockback_resistance": {
+    "value": 1
+   },
+   "minecraft:persistent": {},
+   "minecraft:nameable": {
+    "always_show": false,
+    "allow_name_tag_renaming": false
+   },
+   "minecraft:fire_immune": {},
+   "minecraft:health": {
+    "value": 20,
+    "max": 20
+   },
+   "minecraft:type_family": {
+    "family": [
+     "stephen",
+     "frame",
+     "inanimate"
+    ]
+   },
+   "minecraft:conditional_bandwidth_optimization": {},
+   "minecraft:interact": {
+    "interactions": [
+     {
+      "on_interact": {
+       "event": "stephen:noop",
+       "target": "self"
+      },
+      "interact_text": "action.interact.rotate",
+      "swing": true
+     }
+    ]
+   },
+   "minecraft:custom_hit_test": {
+    "hitboxes": [
+     {
+      "width": 0.55,
+      "height": 0.45,
+      "pivot": [
+       0,
+       0.2,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  "events": {
+   "stephen:noop": {}
+  }
+ }
+}

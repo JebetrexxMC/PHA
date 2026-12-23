@@ -1,0 +1,84 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "stephen:signtext",
+   "materials": {
+    "default": "entity_alphatest",
+    "glow": "entity_emissive_alpha"
+   },
+   "textures": {
+    "s00": "textures/stephen/signs/s00",
+    "s01": "textures/stephen/signs/s01",
+    "s02": "textures/stephen/signs/s02",
+    "s03": "textures/stephen/signs/s03",
+    "s04": "textures/stephen/signs/s04",
+    "s05": "textures/stephen/signs/s05",
+    "s06": "textures/stephen/signs/s06",
+    "s07": "textures/stephen/signs/s07",
+    "s08": "textures/stephen/signs/s08",
+    "s09": "textures/stephen/signs/s09",
+    "s10": "textures/stephen/signs/s10",
+    "s11": "textures/stephen/signs/s11",
+    "s12": "textures/stephen/signs/s12",
+    "s13": "textures/stephen/signs/s13",
+    "s14": "textures/stephen/signs/s14",
+    "s15": "textures/stephen/signs/s15",
+    "s16": "textures/stephen/signs/s16",
+    "s17": "textures/stephen/signs/s17",
+    "s18": "textures/stephen/signs/s18",
+    "s19": "textures/stephen/signs/s19",
+    "s20": "textures/stephen/signs/s20",
+    "s21": "textures/stephen/signs/s21",
+    "s22": "textures/stephen/signs/s22",
+    "s23": "textures/stephen/signs/s23",
+    "s24": "textures/stephen/signs/s24",
+    "s25": "textures/stephen/signs/s25",
+    "s26": "textures/stephen/signs/s26",
+    "s27": "textures/stephen/signs/s27",
+    "s28": "textures/stephen/signs/s28",
+    "s29": "textures/stephen/signs/s29",
+    "s30": "textures/stephen/signs/s30",
+    "s31": "textures/stephen/signs/s31",
+    "s32": "textures/stephen/signs/s32",
+    "s33": "textures/stephen/signs/s33",
+    "s34": "textures/stephen/signs/s34",
+    "s35": "textures/stephen/signs/s35",
+    "s36": "textures/stephen/signs/s36",
+    "s37": "textures/stephen/signs/s37",
+    "s38": "textures/stephen/signs/s38",
+    "s39": "textures/stephen/signs/s39",
+    "s40": "textures/stephen/signs/s40",
+    "s41": "textures/stephen/signs/s41",
+    "s42": "textures/stephen/signs/s42",
+    "s43": "textures/stephen/signs/s43",
+    "s44": "textures/stephen/signs/s44",
+    "s45": "textures/stephen/signs/s45",
+    "s46": "textures/stephen/signs/s46",
+    "s47": "textures/stephen/signs/s47",
+    "s48": "textures/stephen/signs/s48",
+    "s49": "textures/stephen/signs/s49",
+    "s50": "textures/stephen/signs/s50",
+    "s51": "textures/stephen/signs/s51",
+    "s52": "textures/stephen/signs/s52",
+    "s53": "textures/stephen/signs/s53",
+    "s54": "textures/stephen/signs/s54",
+    "s55": "textures/stephen/signs/s55",
+    "s56": "textures/stephen/signs/s56",
+    "s57": "textures/stephen/signs/s57",
+    "s58": "textures/stephen/signs/s58"
+   },
+   "geometry": {
+    "default": "geometry.stephen.signtext"
+   },
+   "render_controllers": [
+    {
+     "controller.render.stephen.signtext": "q.property('stephen:sign') > 0 && !q.property('stephen:glow')"
+    },
+    {
+     "controller.render.stephen.signtext_glow": "q.property('stephen:sign') > 0 && q.property('stephen:glow')"
+    }
+   ]
+  }
+ }
+}

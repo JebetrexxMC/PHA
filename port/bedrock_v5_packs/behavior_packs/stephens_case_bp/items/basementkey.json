@@ -1,0 +1,18 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:item": {
+  "description": {
+   "identifier": "stephen:basementkey",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "stephen_basementkey",
+   "minecraft:display_name": {
+    "value": "§r§7§lBasement Key"
+   },
+   "minecraft:max_stack_size": 64
+  }
+ }
+}

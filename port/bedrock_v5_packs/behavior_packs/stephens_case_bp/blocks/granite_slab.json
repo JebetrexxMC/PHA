@@ -1,0 +1,124 @@
+{
+ "format_version": "1.21.80",
+ "minecraft:block": {
+  "description": {
+   "identifier": "stephen:granite_slab",
+   "menu_category": {
+    "category": "construction"
+   },
+   "states": {
+    "stephen:v": [
+     0,
+     1
+    ]
+   }
+  },
+  "components": {
+   "minecraft:light_dampening": 0,
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 1
+   },
+   "minecraft:display_name": "tile.stephen:granite_slab.name",
+   "minecraft:light_emission": 0,
+   "minecraft:geometry": "geometry.stephen.empty",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "stephen_empty",
+     "render_method": "alpha_test"
+    }
+   },
+   "minecraft:collision_box": {
+    "origin": [
+     -8,
+     8,
+     -8
+    ],
+    "size": [
+     16,
+     8,
+     16
+    ]
+   },
+   "minecraft:selection_box": {
+    "origin": [
+     -8,
+     8,
+     -8
+    ],
+    "size": [
+     16,
+     8,
+     16
+    ]
+   }
+  },
+  "permutations": [
+   {
+    "condition": "q.block_state('stephen:v') == 0",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.granite_slab_0",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_table1",
+       "render_method": "alpha_test",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_table4",
+       "render_method": "alpha_test",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m2": {
+       "texture": "st_block_red_nether_bricks",
+       "render_method": "alpha_test",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m3": {
+       "texture": "stephen_empty",
+       "render_method": "alpha_test"
+      },
+      "m4": {
+       "texture": "st_block_floor",
+       "render_method": "alpha_test",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_table1",
+       "render_method": "alpha_test",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       8,
+       -8
+      ],
+      "size": [
+       16,
+       8,
+       16
+      ]
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       8,
+       -8
+      ],
+      "size": [
+       16,
+       8,
+       16
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

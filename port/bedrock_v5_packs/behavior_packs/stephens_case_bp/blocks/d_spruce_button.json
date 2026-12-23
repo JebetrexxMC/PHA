@@ -1,0 +1,297 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:block": {
+  "description": {
+   "identifier": "stephen:d_spruce_button",
+   "menu_category": {
+    "category": "construction"
+   },
+   "states": {
+    "stephen:v": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  "components": {
+   "minecraft:light_dampening": 0,
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 1
+   },
+   "minecraft:display_name": "tile.stephen:d_spruce_button.name",
+   "minecraft:light_emission": 0,
+   "minecraft:geometry": "geometry.stephen.empty",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "stephen_empty",
+     "render_method": "alpha_test"
+    }
+   },
+   "minecraft:collision_box": false,
+   "minecraft:selection_box": {
+    "origin": [
+     -8,
+     0,
+     -8
+    ],
+    "size": [
+     16,
+     16,
+     16
+    ]
+   }
+  },
+  "permutations": [
+   {
+    "condition": "q.block_state('stephen:v') == 0",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_spruce_button_0",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_table1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_eattable3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m2": {
+       "texture": "st_block_book7",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m3": {
+       "texture": "st_block_book2",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m4": {
+       "texture": "st_block_book1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m5": {
+       "texture": "st_block_book3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_table1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       2
+      ],
+      "size": [
+       16,
+       16,
+       6
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 1",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_spruce_button_1",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_table1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_eattable3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m2": {
+       "texture": "st_block_book7",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m3": {
+       "texture": "st_block_book2",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m4": {
+       "texture": "st_block_book1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m5": {
+       "texture": "st_block_book3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_table1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       6,
+       16,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 2",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_spruce_button_2",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_table1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_eattable3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m2": {
+       "texture": "st_block_book7",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m3": {
+       "texture": "st_block_book2",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m4": {
+       "texture": "st_block_book1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m5": {
+       "texture": "st_block_book3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_table1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       6
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 3",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_spruce_button_3",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_table1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_eattable3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m2": {
+       "texture": "st_block_book7",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m3": {
+       "texture": "st_block_book2",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m4": {
+       "texture": "st_block_book1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m5": {
+       "texture": "st_block_book3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_table1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       2,
+       0,
+       -8
+      ],
+      "size": [
+       6,
+       16,
+       16
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

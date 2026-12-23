@@ -1,0 +1,328 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:entity": {
+  "description": {
+   "identifier": "stephen:stand",
+   "is_spawnable": true,
+   "is_summonable": true,
+   "properties": {
+    "stephen:hx": {
+     "type": "float",
+     "range": [
+      -360.0,
+      360.0
+     ],
+     "default": 0.0,
+     "client_sync": true
+    },
+    "stephen:hy": {
+     "type": "float",
+     "range": [
+      -360.0,
+      360.0
+     ],
+     "default": 0.0,
+     "client_sync": true
+    },
+    "stephen:hz": {
+     "type": "float",
+     "range": [
+      -360.0,
+      360.0
+     ],
+     "default": 0.0,
+     "client_sync": true
+    },
+    "stephen:bx": {
+     "type": "float",
+     "range": [
+      -360.0,
+      360.0
+     ],
+     "default": 0.0,
+     "client_sync": true
+    },
+    "stephen:by": {
+     "type": "float",
+     "range": [
+      -360.0,
+      360.0
+     ],
+     "default": 0.0,
+     "client_sync": true
+    },
+    "stephen:bz": {
+     "type": "float",
+     "range": [
+      -360.0,
+      360.0
+     ],
+     "default": 0.0,
+     "client_sync": true
+    },
+    "stephen:lax": {
+     "type": "float",
+     "range": [
+      -360.0,
+      360.0
+     ],
+     "default": -10.0,
+     "client_sync": true
+    },
+    "stephen:lay": {
+     "type": "float",
+     "range": [
+      -360.0,
+      360.0
+     ],
+     "default": 0.0,
+     "client_sync": true
+    },
+    "stephen:laz": {
+     "type": "float",
+     "range": [
+      -360.0,
+      360.0
+     ],
+     "default": -10.0,
+     "client_sync": true
+    },
+    "stephen:rax": {
+     "type": "float",
+     "range": [
+      -360.0,
+      360.0
+     ],
+     "default": -15.0,
+     "client_sync": true
+    },
+    "stephen:ray": {
+     "type": "float",
+     "range": [
+      -360.0,
+      360.0
+     ],
+     "default": 0.0,
+     "client_sync": true
+    },
+    "stephen:raz": {
+     "type": "float",
+     "range": [
+      -360.0,
+      360.0
+     ],
+     "default": 10.0,
+     "client_sync": true
+    },
+    "stephen:llx": {
+     "type": "float",
+     "range": [
+      -360.0,
+      360.0
+     ],
+     "default": -1.0,
+     "client_sync": true
+    },
+    "stephen:lly": {
+     "type": "float",
+     "range": [
+      -360.0,
+      360.0
+     ],
+     "default": 0.0,
+     "client_sync": true
+    },
+    "stephen:llz": {
+     "type": "float",
+     "range": [
+      -360.0,
+      360.0
+     ],
+     "default": -1.0,
+     "client_sync": true
+    },
+    "stephen:rlx": {
+     "type": "float",
+     "range": [
+      -360.0,
+      360.0
+     ],
+     "default": 1.0,
+     "client_sync": true
+    },
+    "stephen:rly": {
+     "type": "float",
+     "range": [
+      -360.0,
+      360.0
+     ],
+     "default": 0.0,
+     "client_sync": true
+    },
+    "stephen:rlz": {
+     "type": "float",
+     "range": [
+      -360.0,
+      360.0
+     ],
+     "default": 1.0,
+     "client_sync": true
+    },
+    "stephen:head": {
+     "type": "int",
+     "range": [
+      0,
+      255
+     ],
+     "default": 0,
+     "client_sync": true
+    },
+    "stephen:hand": {
+     "type": "int",
+     "range": [
+      0,
+      255
+     ],
+     "default": 0,
+     "client_sync": true
+    },
+    "stephen:helm": {
+     "type": "int",
+     "range": [
+      0,
+      16
+     ],
+     "default": 0,
+     "client_sync": true
+    },
+    "stephen:chest": {
+     "type": "int",
+     "range": [
+      0,
+      16
+     ],
+     "default": 0,
+     "client_sync": true
+    },
+    "stephen:legs": {
+     "type": "int",
+     "range": [
+      0,
+      16
+     ],
+     "default": 0,
+     "client_sync": true
+    },
+    "stephen:feet": {
+     "type": "int",
+     "range": [
+      0,
+      16
+     ],
+     "default": 0,
+     "client_sync": true
+    },
+    "stephen:flags": {
+     "type": "int",
+     "range": [
+      0,
+      255
+     ],
+     "default": 0,
+     "client_sync": true
+    },
+    "stephen:lit": {
+     "type": "int",
+     "range": [
+      0,
+      16
+     ],
+     "default": 0,
+     "client_sync": true
+    }
+   }
+  },
+  "components": {
+   "minecraft:physics": {
+    "has_gravity": false,
+    "has_collision": false
+   },
+   "minecraft:pushable": {
+    "is_pushable": false,
+    "is_pushable_by_piston": false
+   },
+   "minecraft:damage_sensor": {
+    "triggers": [
+     {
+      "cause": "all",
+      "deals_damage": "no"
+     }
+    ]
+   },
+   "minecraft:collision_box": {
+    "width": 0.01,
+    "height": 0.01
+   },
+   "minecraft:knockback_resistance": {
+    "value": 1
+   },
+   "minecraft:persistent": {},
+   "minecraft:nameable": {
+    "always_show": false,
+    "allow_name_tag_renaming": false
+   },
+   "minecraft:fire_immune": {},
+   "minecraft:health": {
+    "value": 20,
+    "max": 20
+   },
+   "minecraft:type_family": {
+    "family": [
+     "stephen",
+     "stand",
+     "inanimate"
+    ]
+   },
+   "minecraft:conditional_bandwidth_optimization": {},
+   "minecraft:custom_hit_test": {
+    "hitboxes": [
+     {
+      "width": 0.01,
+      "height": 0.01,
+      "pivot": [
+       0,
+       100,
+       0
+      ]
+     }
+    ]
+   },
+   "minecraft:body_rotation_always_follows_head": {}
+  },
+  "component_groups": {
+   "stephen:nametag": {
+    "minecraft:nameable": {
+     "always_show": true,
+     "allow_name_tag_renaming": false
+    }
+   }
+  },
+  "events": {
+   "stephen:noop": {},
+   "stephen:show_name": {
+    "add": {
+     "component_groups": [
+      "stephen:nametag"
+     ]
+    }
+   },
+   "stephen:hide_name": {
+    "remove": {
+     "component_groups": [
+      "stephen:nametag"
+     ]
+    }
+   }
+  }
+ }
+}

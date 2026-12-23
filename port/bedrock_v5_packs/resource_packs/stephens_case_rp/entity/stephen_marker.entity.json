@@ -1,0 +1,20 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "stephen:marker",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/stephen/empty"
+   },
+   "geometry": {
+    "default": "geometry.stephen.marker_empty"
+   },
+   "render_controllers": [
+    "controller.render.stephen.marker"
+   ]
+  }
+ }
+}

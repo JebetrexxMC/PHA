@@ -1,0 +1,18 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:item": {
+  "description": {
+   "identifier": "stephen:boots",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "stephen_boots",
+   "minecraft:display_name": {
+    "value": "§r§4§lPair of Boots"
+   },
+   "minecraft:max_stack_size": 64
+  }
+ }
+}

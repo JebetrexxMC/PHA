@@ -1,0 +1,150 @@
+{
+ "resource_pack_name": "stephen",
+ "texture_name": "atlas.items",
+ "texture_data": {
+  "stephen_coal_1101": {
+   "textures": "textures/stephen/items/icons/coal_1101"
+  },
+  "stephen_iron_door_1000": {
+   "textures": "textures/stephen/items/icons/iron_door_1000"
+  },
+  "stephen_charcoal_1000": {
+   "textures": "textures/stephen/items/icons/charcoal_1000"
+  },
+  "stephen_stablekey": {
+   "textures": "textures/stephen/items/icons/stablekey"
+  },
+  "stephen_iron_door_1001": {
+   "textures": "textures/stephen/items/icons/iron_door_1001"
+  },
+  "stephen_iron_door_1006": {
+   "textures": "textures/stephen/items/icons/iron_door_1006"
+  },
+  "stephen_iron_door_1005": {
+   "textures": "textures/stephen/items/icons/iron_door_1005"
+  },
+  "stephen_aidkit": {
+   "textures": "textures/stephen/items/icons/aidkit"
+  },
+  "stephen_diary3": {
+   "textures": "textures/stephen/items/icons/diary3"
+  },
+  "stephen_2fkey": {
+   "textures": "textures/stephen/items/icons/2fkey"
+  },
+  "stephen_iron_hoe_1001": {
+   "textures": "textures/stephen/items/icons/iron_hoe_1001"
+  },
+  "stephen_coal_1202": {
+   "textures": "textures/stephen/items/icons/coal_1202"
+  },
+  "stephen_coal_1203": {
+   "textures": "textures/stephen/items/icons/coal_1203"
+  },
+  "stephen_iron_door_1002": {
+   "textures": "textures/stephen/items/icons/iron_door_1002"
+  },
+  "stephen_iron_door_1004": {
+   "textures": "textures/stephen/items/icons/iron_door_1004"
+  },
+  "stephen_housekey": {
+   "textures": "textures/stephen/items/icons/housekey"
+  },
+  "stephen_charcoal_1003": {
+   "textures": "textures/stephen/items/icons/charcoal_1003"
+  },
+  "stephen_suicide": {
+   "textures": "textures/stephen/items/icons/suicide"
+  },
+  "stephen_coal_1201": {
+   "textures": "textures/stephen/items/icons/coal_1201"
+  },
+  "stephen_iron_door_1003": {
+   "textures": "textures/stephen/items/icons/iron_door_1003"
+  },
+  "stephen_iron_door_1007": {
+   "textures": "textures/stephen/items/icons/iron_door_1007"
+  },
+  "stephen_sewerkey": {
+   "textures": "textures/stephen/items/icons/sewerkey"
+  },
+  "stephen_charcoal_1004": {
+   "textures": "textures/stephen/items/icons/charcoal_1004"
+  },
+  "stephen_silokey": {
+   "textures": "textures/stephen/items/icons/silokey"
+  },
+  "stephen_flash": {
+   "textures": "textures/stephen/items/icons/flash"
+  },
+  "stephen_pjar": {
+   "textures": "textures/stephen/items/icons/pjar"
+  },
+  "stephen_diary2": {
+   "textures": "textures/stephen/items/icons/diary2"
+  },
+  "stephen_charcoal_1002": {
+   "textures": "textures/stephen/items/icons/charcoal_1002"
+  },
+  "stephen_coal_1103": {
+   "textures": "textures/stephen/items/icons/coal_1103"
+  },
+  "stephen_coal_1000": {
+   "textures": "textures/stephen/items/icons/coal_1000"
+  },
+  "stephen_coal_1102": {
+   "textures": "textures/stephen/items/icons/coal_1102"
+  },
+  "stephen_iron_hoe_1000": {
+   "textures": "textures/stephen/items/icons/iron_hoe_1000"
+  },
+  "stephen_coal_1104": {
+   "textures": "textures/stephen/items/icons/coal_1104"
+  },
+  "stephen_envelope": {
+   "textures": "textures/stephen/items/icons/envelope"
+  },
+  "stephen_charcoal_1001": {
+   "textures": "textures/stephen/items/icons/charcoal_1001"
+  },
+  "stephen_hiddenitem2": {
+   "textures": "textures/stephen/items/icons/hiddenitem2"
+  },
+  "stephen_hiddenitem": {
+   "textures": "textures/stephen/items/icons/hiddenitem"
+  },
+  "stephen_hiddenitem3": {
+   "textures": "textures/stephen/items/icons/hiddenitem3"
+  },
+  "stephen_diary1": {
+   "textures": "textures/stephen/items/icons/diary1"
+  },
+  "stephen_anger": {
+   "textures": "textures/stephen/items/icons/anger"
+  },
+  "stephen_tutorialkey": {
+   "textures": "textures/stephen/items/icons/tutorialkey"
+  },
+  "stephen_iron_door_1008": {
+   "textures": "textures/stephen/items/icons/iron_door_1008"
+  },
+  "stephen_knifeweapon": {
+   "textures": "textures/stephen/items/icons/knifeweapon"
+  },
+  "stephen_basementkey": {
+   "textures": "textures/stephen/items/icons/basementkey"
+  },
+  "stephen_boots": {
+   "textures": "textures/stephen/items/icons/boots"
+  },
+  "stephen_diamond_hoe_1001": {
+   "textures": "textures/stephen/items/icons/diamond_hoe_1001"
+  },
+  "stephen_diamond_hoe_1000": {
+   "textures": "textures/stephen/items/icons/diamond_hoe_1000"
+  },
+  "stephen_killhousekey": {
+   "textures": "textures/stephen/items/icons/killhousekey"
+  }
+ }
+}

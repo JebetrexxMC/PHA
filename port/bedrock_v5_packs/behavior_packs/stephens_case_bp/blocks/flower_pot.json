@@ -1,0 +1,110 @@
+{
+ "format_version": "1.21.80",
+ "minecraft:block": {
+  "description": {
+   "identifier": "stephen:flower_pot",
+   "menu_category": {
+    "category": "construction"
+   },
+   "states": {
+    "stephen:v": [
+     0,
+     1
+    ]
+   }
+  },
+  "components": {
+   "minecraft:light_dampening": 0,
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 1
+   },
+   "minecraft:display_name": "tile.stephen:flower_pot.name",
+   "minecraft:light_emission": 0,
+   "minecraft:geometry": "geometry.stephen.empty",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "stephen_empty",
+     "render_method": "alpha_test"
+    }
+   },
+   "minecraft:collision_box": {
+    "origin": [
+     -3.636881937237625,
+     0,
+     -3.636881937237625
+    ],
+    "size": [
+     7.27376387447525,
+     4.703626673554956,
+     7.27376387447525
+    ]
+   },
+   "minecraft:selection_box": {
+    "origin": [
+     -3.636881937237625,
+     0,
+     -3.636881937237625
+    ],
+    "size": [
+     7.27376387447525,
+     4.703626673554956,
+     7.27376387447525
+    ]
+   }
+  },
+  "permutations": [
+   {
+    "condition": "q.block_state('stephen:v') == 0",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.flower_pot_0",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "stephen_empty",
+       "render_method": "alpha_test"
+      },
+      "m1": {
+       "texture": "st_block_pot",
+       "render_method": "alpha_test",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m2": {
+       "texture": "st_block_pot2",
+       "render_method": "alpha_test",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "stephen_empty",
+       "render_method": "alpha_test"
+      }
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -3.636881937237625,
+       0,
+       -3.636881937237625
+      ],
+      "size": [
+       7.27376387447525,
+       4.703626673554956,
+       7.27376387447525
+      ]
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -3.636881937237625,
+       0,
+       -3.636881937237625
+      ],
+      "size": [
+       7.27376387447525,
+       4.703626673554956,
+       7.27376387447525
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

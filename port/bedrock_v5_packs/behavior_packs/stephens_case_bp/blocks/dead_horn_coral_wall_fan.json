@@ -1,0 +1,204 @@
+{
+ "format_version": "1.21.80",
+ "minecraft:block": {
+  "description": {
+   "identifier": "stephen:dead_horn_coral_wall_fan",
+   "menu_category": {
+    "category": "construction"
+   },
+   "states": {
+    "stephen:v": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  "components": {
+   "minecraft:light_dampening": 0,
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 1
+   },
+   "minecraft:display_name": "tile.stephen:dead_horn_coral_wall_fan.name",
+   "minecraft:light_emission": 0,
+   "minecraft:geometry": "geometry.stephen.empty",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "stephen_empty",
+     "render_method": "alpha_test"
+    }
+   },
+   "minecraft:collision_box": {
+    "origin": [
+     -8,
+     0,
+     -8
+    ],
+    "size": [
+     16,
+     16,
+     4.000000000000001
+    ]
+   },
+   "minecraft:selection_box": {
+    "origin": [
+     -8,
+     0,
+     -8
+    ],
+    "size": [
+     16,
+     16,
+     4.000000000000001
+    ]
+   }
+  },
+  "permutations": [
+   {
+    "condition": "q.block_state('stephen:v') == 0",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.empty",
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "stephen_empty",
+       "render_method": "alpha_test"
+      }
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       4.000000000000001
+      ]
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       4.000000000000001
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 1",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.empty",
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "stephen_empty",
+       "render_method": "alpha_test"
+      }
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       3.9999999999999982,
+       0,
+       -8
+      ],
+      "size": [
+       4.000000000000002,
+       16,
+       16
+      ]
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       3.9999999999999982,
+       0,
+       -8
+      ],
+      "size": [
+       4.000000000000002,
+       16,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 2",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.empty",
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "stephen_empty",
+       "render_method": "alpha_test"
+      }
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       4.0,
+       16,
+       16
+      ]
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       4.0,
+       16,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 3",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.empty",
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "stephen_empty",
+       "render_method": "alpha_test"
+      }
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       4
+      ],
+      "size": [
+       16,
+       16,
+       4
+      ]
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       4
+      ],
+      "size": [
+       16,
+       16,
+       4
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

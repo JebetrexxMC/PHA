@@ -1,0 +1,54 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:entity": {
+  "description": {
+   "identifier": "stephen:marker",
+   "is_spawnable": false,
+   "is_summonable": true
+  },
+  "components": {
+   "minecraft:physics": {
+    "has_gravity": false,
+    "has_collision": false
+   },
+   "minecraft:pushable": {
+    "is_pushable": false,
+    "is_pushable_by_piston": false
+   },
+   "minecraft:damage_sensor": {
+    "triggers": [
+     {
+      "cause": "all",
+      "deals_damage": "no"
+     }
+    ]
+   },
+   "minecraft:collision_box": {
+    "width": 0.01,
+    "height": 0.01
+   },
+   "minecraft:knockback_resistance": {
+    "value": 1
+   },
+   "minecraft:persistent": {},
+   "minecraft:nameable": {
+    "always_show": false,
+    "allow_name_tag_renaming": false
+   },
+   "minecraft:fire_immune": {},
+   "minecraft:health": {
+    "value": 20,
+    "max": 20
+   },
+   "minecraft:type_family": {
+    "family": [
+     "stephen",
+     "marker",
+     "inanimate"
+    ]
+   },
+   "minecraft:conditional_bandwidth_optimization": {}
+  },
+  "events": {}
+ }
+}

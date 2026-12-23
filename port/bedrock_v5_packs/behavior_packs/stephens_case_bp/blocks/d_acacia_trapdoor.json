@@ -1,0 +1,766 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:block": {
+  "description": {
+   "identifier": "stephen:d_acacia_trapdoor",
+   "menu_category": {
+    "category": "construction"
+   },
+   "states": {
+    "stephen:v": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  },
+  "components": {
+   "minecraft:light_dampening": 0,
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 1
+   },
+   "minecraft:display_name": "tile.stephen:d_acacia_trapdoor.name",
+   "minecraft:light_emission": 0,
+   "minecraft:geometry": "geometry.stephen.empty",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "stephen_empty",
+     "render_method": "alpha_test"
+    }
+   },
+   "minecraft:collision_box": false,
+   "minecraft:selection_box": {
+    "origin": [
+     -8,
+     0,
+     -8
+    ],
+    "size": [
+     16,
+     16,
+     16
+    ]
+   },
+   "stephen:toggle": {}
+  },
+  "permutations": [
+   {
+    "condition": "q.block_state('stephen:v') == 0",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_acacia_trapdoor_0",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 1",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_acacia_trapdoor_1",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 2",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_acacia_trapdoor_2",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 3",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_acacia_trapdoor_3",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 4",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_acacia_trapdoor_4",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       6
+      ],
+      "size": [
+       16,
+       16,
+       2
+      ]
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       6
+      ],
+      "size": [
+       16,
+       16,
+       2
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 5",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_acacia_trapdoor_5",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       2,
+       16,
+       16
+      ]
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       2,
+       16,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 6",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_acacia_trapdoor_6",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       2
+      ]
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       2
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 7",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_acacia_trapdoor_7",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       6,
+       0,
+       -8
+      ],
+      "size": [
+       2,
+       16,
+       16
+      ]
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       6,
+       0,
+       -8
+      ],
+      "size": [
+       2,
+       16,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 8",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_acacia_trapdoor_8",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       2
+      ]
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       2
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 9",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_acacia_trapdoor_9",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       6,
+       0,
+       -8
+      ],
+      "size": [
+       2,
+       16,
+       16
+      ]
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       6,
+       0,
+       -8
+      ],
+      "size": [
+       2,
+       16,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 10",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_acacia_trapdoor_10",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       6
+      ],
+      "size": [
+       16,
+       16,
+       2
+      ]
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       6
+      ],
+      "size": [
+       16,
+       16,
+       2
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 11",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_acacia_trapdoor_11",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       2,
+       16,
+       16
+      ]
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       2,
+       16,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 12",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_acacia_trapdoor_12",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       14,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       14,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 13",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_acacia_trapdoor_13",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       14,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       14,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 14",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_acacia_trapdoor_14",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       14,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       14,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 15",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_acacia_trapdoor_15",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       14,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       14,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

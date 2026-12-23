@@ -1,0 +1,150 @@
+{
+ "format_version": "1.10.0",
+ "render_controllers": {
+  "controller.render.stephen.furniture": {
+   "arrays": {
+    "geometries": {
+     "Array.g": [
+      "Geometry.g00",
+      "Geometry.g01",
+      "Geometry.g02",
+      "Geometry.g03",
+      "Geometry.g04",
+      "Geometry.g05",
+      "Geometry.g06",
+      "Geometry.g07",
+      "Geometry.g08",
+      "Geometry.g09",
+      "Geometry.g10",
+      "Geometry.g11",
+      "Geometry.g12",
+      "Geometry.g13",
+      "Geometry.g14",
+      "Geometry.g15",
+      "Geometry.g16",
+      "Geometry.g17",
+      "Geometry.g18",
+      "Geometry.g19",
+      "Geometry.g20",
+      "Geometry.g21",
+      "Geometry.g22",
+      "Geometry.g23"
+     ]
+    },
+    "textures": {
+     "Array.t": [
+      "Texture.t00",
+      "Texture.t01",
+      "Texture.t02",
+      "Texture.t03",
+      "Texture.t04",
+      "Texture.t05",
+      "Texture.t06",
+      "Texture.t07",
+      "Texture.t08",
+      "Texture.t09",
+      "Texture.t10",
+      "Texture.t11",
+      "Texture.t12",
+      "Texture.t13",
+      "Texture.t14",
+      "Texture.t15",
+      "Texture.t16",
+      "Texture.t17",
+      "Texture.t18",
+      "Texture.t19",
+      "Texture.t20",
+      "Texture.t21",
+      "Texture.t22",
+      "Texture.t23"
+     ]
+    }
+   },
+   "geometry": "Array.g[q.property('stephen:model')]",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Array.t[q.property('stephen:model')]"
+   ]
+  },
+  "controller.render.stephen.furniture_lit": {
+   "arrays": {
+    "geometries": {
+     "Array.g": [
+      "Geometry.g00",
+      "Geometry.g01",
+      "Geometry.g02",
+      "Geometry.g03",
+      "Geometry.g04",
+      "Geometry.g05",
+      "Geometry.g06",
+      "Geometry.g07",
+      "Geometry.g08",
+      "Geometry.g09",
+      "Geometry.g10",
+      "Geometry.g11",
+      "Geometry.g12",
+      "Geometry.g13",
+      "Geometry.g14",
+      "Geometry.g15",
+      "Geometry.g16",
+      "Geometry.g17",
+      "Geometry.g18",
+      "Geometry.g19",
+      "Geometry.g20",
+      "Geometry.g21",
+      "Geometry.g22",
+      "Geometry.g23"
+     ]
+    },
+    "textures": {
+     "Array.t": [
+      "Texture.t00",
+      "Texture.t01",
+      "Texture.t02",
+      "Texture.t03",
+      "Texture.t04",
+      "Texture.t05",
+      "Texture.t06",
+      "Texture.t07",
+      "Texture.t08",
+      "Texture.t09",
+      "Texture.t10",
+      "Texture.t11",
+      "Texture.t12",
+      "Texture.t13",
+      "Texture.t14",
+      "Texture.t15",
+      "Texture.t16",
+      "Texture.t17",
+      "Texture.t18",
+      "Texture.t19",
+      "Texture.t20",
+      "Texture.t21",
+      "Texture.t22",
+      "Texture.t23"
+     ]
+    }
+   },
+   "geometry": "Array.g[q.property('stephen:model')]",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Array.t[q.property('stephen:model')]"
+   ],
+   "ignore_lighting": true,
+   "overlay_color": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": "math.clamp(1.0 - (0.12 + 0.88 * math.pow((q.property('stephen:lit') - 1) / 15.0, 1.25)), 0.0, 0.9)"
+   }
+  }
+ }
+}

@@ -1,0 +1,506 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:block": {
+  "description": {
+   "identifier": "stephen:d_crimson_fence_gate",
+   "menu_category": {
+    "category": "construction"
+   },
+   "states": {
+    "stephen:v": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   }
+  },
+  "components": {
+   "minecraft:light_dampening": 0,
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 1
+   },
+   "minecraft:display_name": "tile.stephen:d_crimson_fence_gate.name",
+   "minecraft:light_emission": 0,
+   "minecraft:geometry": "geometry.stephen.empty",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "stephen_empty",
+     "render_method": "alpha_test"
+    }
+   },
+   "minecraft:collision_box": false,
+   "minecraft:selection_box": {
+    "origin": [
+     -8,
+     0,
+     -8
+    ],
+    "size": [
+     16,
+     16,
+     16
+    ]
+   },
+   "stephen:toggle": {}
+  },
+  "permutations": [
+   {
+    "condition": "q.block_state('stephen:v') == 0",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_crimson_fence_gate_0",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m2": {
+       "texture": "st_block_chair2",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m3": {
+       "texture": "st_block_chair1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       13
+      ]
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       13
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 1",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_crimson_fence_gate_1",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m2": {
+       "texture": "st_block_chair2",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m3": {
+       "texture": "st_block_chair1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -5,
+       0,
+       -8
+      ],
+      "size": [
+       13,
+       16,
+       16
+      ]
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -5,
+       0,
+       -8
+      ],
+      "size": [
+       13,
+       16,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 2",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_crimson_fence_gate_2",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m2": {
+       "texture": "st_block_chair2",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m3": {
+       "texture": "st_block_chair1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -5
+      ],
+      "size": [
+       16,
+       16,
+       13
+      ]
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       -5
+      ],
+      "size": [
+       16,
+       16,
+       13
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 3",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_crimson_fence_gate_3",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m2": {
+       "texture": "st_block_chair2",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m3": {
+       "texture": "st_block_chair1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       13,
+       16,
+       16
+      ]
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       13,
+       16,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 4",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_crimson_fence_gate_4",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m2": {
+       "texture": "st_block_chair2",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m3": {
+       "texture": "st_block_chair1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       13
+      ]
+     },
+     "minecraft:collision_box": false
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 5",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_crimson_fence_gate_5",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m2": {
+       "texture": "st_block_chair2",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m3": {
+       "texture": "st_block_chair1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -5,
+       0,
+       -8
+      ],
+      "size": [
+       13,
+       16,
+       16
+      ]
+     },
+     "minecraft:collision_box": false
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 6",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_crimson_fence_gate_6",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m2": {
+       "texture": "st_block_chair2",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m3": {
+       "texture": "st_block_chair1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -5
+      ],
+      "size": [
+       16,
+       16,
+       13
+      ]
+     },
+     "minecraft:collision_box": false
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 7",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.d_crimson_fence_gate_7",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_chair4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_chair3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m2": {
+       "texture": "st_block_chair2",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m3": {
+       "texture": "st_block_chair1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_chair4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       13,
+       16,
+       16
+      ]
+     },
+     "minecraft:collision_box": false
+    }
+   }
+  ]
+ }
+}

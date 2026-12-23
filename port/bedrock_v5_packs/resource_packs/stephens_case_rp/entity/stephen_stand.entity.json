@@ -1,0 +1,258 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "stephen:stand",
+   "materials": {
+    "default": "entity_alphatest",
+    "glow": "entity_emissive_alpha"
+   },
+   "textures": {
+    "stand": "textures/entity/armor_stand",
+    "steve": "textures/entity/steve",
+    "diamond_1": "textures/stephen/armor/diamond_layer_1",
+    "diamond_2": "textures/stephen/armor/diamond_layer_2",
+    "iron_1": "textures/stephen/armor/iron_layer_1",
+    "iron_2": "textures/stephen/armor/iron_layer_2",
+    "gold_1": "textures/stephen/armor/gold_layer_1",
+    "gold_2": "textures/stephen/armor/gold_layer_2",
+    "chainmail_1": "textures/stephen/armor/chainmail_layer_1",
+    "chainmail_2": "textures/stephen/armor/chainmail_layer_2",
+    "leather_1": "textures/stephen/armor/leather_layer_1",
+    "leather_2": "textures/stephen/armor/leather_layer_2",
+    "netherite_1": "textures/stephen/armor/netherite_layer_1",
+    "netherite_2": "textures/stephen/armor/netherite_layer_2",
+    "h_2floor_door": "textures/stephen/items/head_2floor_door",
+    "h_barndoor": "textures/stephen/items/head_barndoor",
+    "h_barndoorclosed": "textures/stephen/items/head_barndoorclosed",
+    "h_basementdoor": "textures/stephen/items/head_basementdoor",
+    "h_black": "textures/stephen/items/head_black",
+    "h_book": "textures/stephen/items/head_book",
+    "h_boots": "textures/stephen/items/head_boots",
+    "h_bracelet": "textures/stephen/items/head_bracelet",
+    "h_camera": "textures/stephen/items/head_camera",
+    "h_carved_pumpkin": "textures/stephen/items/head_carved_pumpkin",
+    "h_deadboy": "textures/stephen/items/head_deadboy",
+    "h_deadgirl": "textures/stephen/items/head_deadgirl",
+    "h_deadgirl2": "textures/stephen/items/head_deadgirl2",
+    "h_deadmonster": "textures/stephen/items/head_deadmonster",
+    "h_firstaid": "textures/stephen/items/head_firstaid",
+    "h_flower_banner_pattern": "textures/stephen/items/head_flower_banner_pattern",
+    "h_housedoor": "textures/stephen/items/head_housedoor",
+    "h_jack": "textures/stephen/items/head_jack",
+    "h_jackblood1": "textures/stephen/items/head_jackblood1",
+    "h_jackblood2": "textures/stephen/items/head_jackblood2",
+    "h_jackblood3": "textures/stephen/items/head_jackblood3",
+    "h_jackdrive1": "textures/stephen/items/head_jackdrive1",
+    "h_jackdrive2": "textures/stephen/items/head_jackdrive2",
+    "h_jackdrive3": "textures/stephen/items/head_jackdrive3",
+    "h_jackdrive4": "textures/stephen/items/head_jackdrive4",
+    "h_killhouse_door": "textures/stephen/items/head_killhouse_door",
+    "h_letter": "textures/stephen/items/head_letter",
+    "h_monster1": "textures/stephen/items/head_monster1",
+    "h_monster2": "textures/stephen/items/head_monster2",
+    "h_poisonjar": "textures/stephen/items/head_poisonjar",
+    "h_sewersdoor": "textures/stephen/items/head_sewersdoor",
+    "h_silodoor": "textures/stephen/items/head_silodoor",
+    "h_stone_sword": "textures/stephen/items/head_stone_sword",
+    "h_teddy_bear": "textures/stephen/items/head_teddy_bear",
+    "h_tripwire_hook": "textures/stephen/items/head_tripwire_hook",
+    "h_tutorial": "textures/stephen/items/head_tutorial",
+    "i_2floor_door": "textures/stephen/items/hand_2floor_door",
+    "i_barndoor": "textures/stephen/items/hand_barndoor",
+    "i_barndoorclosed": "textures/stephen/items/hand_barndoorclosed",
+    "i_basementdoor": "textures/stephen/items/hand_basementdoor",
+    "i_black": "textures/stephen/items/hand_black",
+    "i_book": "textures/stephen/items/hand_book",
+    "i_boots": "textures/stephen/items/hand_boots",
+    "i_bracelet": "textures/stephen/items/hand_bracelet",
+    "i_camera": "textures/stephen/items/hand_camera",
+    "i_carved_pumpkin": "textures/stephen/items/hand_carved_pumpkin",
+    "i_deadboy": "textures/stephen/items/hand_deadboy",
+    "i_deadgirl": "textures/stephen/items/hand_deadgirl",
+    "i_deadgirl2": "textures/stephen/items/hand_deadgirl2",
+    "i_deadmonster": "textures/stephen/items/hand_deadmonster",
+    "i_firstaid": "textures/stephen/items/hand_firstaid",
+    "i_flower_banner_pattern": "textures/stephen/items/hand_flower_banner_pattern",
+    "i_housedoor": "textures/stephen/items/hand_housedoor",
+    "i_jack": "textures/stephen/items/hand_jack",
+    "i_jackblood1": "textures/stephen/items/hand_jackblood1",
+    "i_jackblood2": "textures/stephen/items/hand_jackblood2",
+    "i_jackblood3": "textures/stephen/items/hand_jackblood3",
+    "i_jackdrive1": "textures/stephen/items/hand_jackdrive1",
+    "i_jackdrive2": "textures/stephen/items/hand_jackdrive2",
+    "i_jackdrive3": "textures/stephen/items/hand_jackdrive3",
+    "i_jackdrive4": "textures/stephen/items/hand_jackdrive4",
+    "i_killhouse_door": "textures/stephen/items/hand_killhouse_door",
+    "i_letter": "textures/stephen/items/hand_letter",
+    "i_monster1": "textures/stephen/items/hand_monster1",
+    "i_monster2": "textures/stephen/items/hand_monster2",
+    "i_poisonjar": "textures/stephen/items/hand_poisonjar",
+    "i_sewersdoor": "textures/stephen/items/hand_sewersdoor",
+    "i_silodoor": "textures/stephen/items/hand_silodoor",
+    "i_stone_sword": "textures/stephen/items/hand_stone_sword",
+    "i_teddy_bear": "textures/stephen/items/hand_teddy_bear",
+    "i_tripwire_hook": "textures/stephen/items/hand_tripwire_hook",
+    "i_tutorial": "textures/stephen/items/hand_tutorial",
+    "a0_diamond_1": "textures/stephen/armor/diamond_layer_1",
+    "a1_iron_1": "textures/stephen/armor/iron_layer_1",
+    "a2_gold_1": "textures/stephen/armor/gold_layer_1",
+    "a3_chainmail_1": "textures/stephen/armor/chainmail_layer_1",
+    "a4_leather_1": "textures/stephen/armor/leather_layer_1",
+    "a5_netherite_1": "textures/stephen/armor/netherite_layer_1",
+    "a0_diamond_2": "textures/stephen/armor/diamond_layer_2",
+    "a1_iron_2": "textures/stephen/armor/iron_layer_2",
+    "a2_gold_2": "textures/stephen/armor/gold_layer_2",
+    "a3_chainmail_2": "textures/stephen/armor/chainmail_layer_2",
+    "a4_leather_2": "textures/stephen/armor/leather_layer_2",
+    "a5_netherite_2": "textures/stephen/armor/netherite_layer_2",
+    "clear": "textures/stephen/misc/clear"
+   },
+   "geometry": {
+    "body": "geometry.stephen.stand",
+    "player_head": "geometry.stephen.head_player_head",
+    "armor_head": "geometry.stephen.armor_head",
+    "armor_chest": "geometry.stephen.armor_chest",
+    "armor_legs": "geometry.stephen.armor_legs",
+    "armor_feet": "geometry.stephen.armor_feet",
+    "h_2floor_door": "geometry.stephen.head_2floor_door",
+    "h_barndoor": "geometry.stephen.head_barndoor",
+    "h_barndoorclosed": "geometry.stephen.head_barndoorclosed",
+    "h_basementdoor": "geometry.stephen.head_basementdoor",
+    "h_black": "geometry.stephen.head_black",
+    "h_book": "geometry.stephen.head_book",
+    "h_boots": "geometry.stephen.head_boots",
+    "h_bracelet": "geometry.stephen.head_bracelet",
+    "h_camera": "geometry.stephen.head_camera",
+    "h_carved_pumpkin": "geometry.stephen.head_carved_pumpkin",
+    "h_deadboy": "geometry.stephen.head_deadboy",
+    "h_deadgirl": "geometry.stephen.head_deadgirl",
+    "h_deadgirl2": "geometry.stephen.head_deadgirl2",
+    "h_deadmonster": "geometry.stephen.head_deadmonster",
+    "h_firstaid": "geometry.stephen.head_firstaid",
+    "h_flower_banner_pattern": "geometry.stephen.head_flower_banner_pattern",
+    "h_housedoor": "geometry.stephen.head_housedoor",
+    "h_jack": "geometry.stephen.head_jack",
+    "h_jackblood1": "geometry.stephen.head_jackblood1",
+    "h_jackblood2": "geometry.stephen.head_jackblood2",
+    "h_jackblood3": "geometry.stephen.head_jackblood3",
+    "h_jackdrive1": "geometry.stephen.head_jackdrive1",
+    "h_jackdrive2": "geometry.stephen.head_jackdrive2",
+    "h_jackdrive3": "geometry.stephen.head_jackdrive3",
+    "h_jackdrive4": "geometry.stephen.head_jackdrive4",
+    "h_killhouse_door": "geometry.stephen.head_killhouse_door",
+    "h_letter": "geometry.stephen.head_letter",
+    "h_monster1": "geometry.stephen.head_monster1",
+    "h_monster2": "geometry.stephen.head_monster2",
+    "h_poisonjar": "geometry.stephen.head_poisonjar",
+    "h_sewersdoor": "geometry.stephen.head_sewersdoor",
+    "h_silodoor": "geometry.stephen.head_silodoor",
+    "h_stone_sword": "geometry.stephen.head_stone_sword",
+    "h_teddy_bear": "geometry.stephen.head_teddy_bear",
+    "h_tripwire_hook": "geometry.stephen.head_tripwire_hook",
+    "h_tutorial": "geometry.stephen.head_tutorial",
+    "i_2floor_door": "geometry.stephen.hand_2floor_door",
+    "i_barndoor": "geometry.stephen.hand_barndoor",
+    "i_barndoorclosed": "geometry.stephen.hand_barndoorclosed",
+    "i_basementdoor": "geometry.stephen.hand_basementdoor",
+    "i_black": "geometry.stephen.hand_black",
+    "i_book": "geometry.stephen.hand_book",
+    "i_boots": "geometry.stephen.hand_boots",
+    "i_bracelet": "geometry.stephen.hand_bracelet",
+    "i_camera": "geometry.stephen.hand_camera",
+    "i_carved_pumpkin": "geometry.stephen.hand_carved_pumpkin",
+    "i_deadboy": "geometry.stephen.hand_deadboy",
+    "i_deadgirl": "geometry.stephen.hand_deadgirl",
+    "i_deadgirl2": "geometry.stephen.hand_deadgirl2",
+    "i_deadmonster": "geometry.stephen.hand_deadmonster",
+    "i_firstaid": "geometry.stephen.hand_firstaid",
+    "i_flower_banner_pattern": "geometry.stephen.hand_flower_banner_pattern",
+    "i_housedoor": "geometry.stephen.hand_housedoor",
+    "i_jack": "geometry.stephen.hand_jack",
+    "i_jackblood1": "geometry.stephen.hand_jackblood1",
+    "i_jackblood2": "geometry.stephen.hand_jackblood2",
+    "i_jackblood3": "geometry.stephen.hand_jackblood3",
+    "i_jackdrive1": "geometry.stephen.hand_jackdrive1",
+    "i_jackdrive2": "geometry.stephen.hand_jackdrive2",
+    "i_jackdrive3": "geometry.stephen.hand_jackdrive3",
+    "i_jackdrive4": "geometry.stephen.hand_jackdrive4",
+    "i_killhouse_door": "geometry.stephen.hand_killhouse_door",
+    "i_letter": "geometry.stephen.hand_letter",
+    "i_monster1": "geometry.stephen.hand_monster1",
+    "i_monster2": "geometry.stephen.hand_monster2",
+    "i_poisonjar": "geometry.stephen.hand_poisonjar",
+    "i_sewersdoor": "geometry.stephen.hand_sewersdoor",
+    "i_silodoor": "geometry.stephen.hand_silodoor",
+    "i_stone_sword": "geometry.stephen.hand_stone_sword",
+    "i_teddy_bear": "geometry.stephen.hand_teddy_bear",
+    "i_tripwire_hook": "geometry.stephen.hand_tripwire_hook",
+    "i_tutorial": "geometry.stephen.hand_tutorial",
+    "anchor": "geometry.stephen.anchor"
+   },
+   "animations": {
+    "pose": "animation.stephen.stand.pose"
+   },
+   "scripts": {
+    "animate": [
+     "pose"
+    ],
+    "scale": "math.mod(math.floor(q.property('stephen:flags') / 2), 2) == 1 ? 0.5 : 1.0"
+   },
+   "render_controllers": [
+    {
+     "controller.render.stephen.stand_body": "(math.mod(q.property('stephen:flags'), 2) == 0) && q.property('stephen:lit') == 0"
+    },
+    {
+     "controller.render.stephen.stand_body_lit": "(math.mod(q.property('stephen:flags'), 2) == 0) && q.property('stephen:lit') > 0"
+    },
+    {
+     "controller.render.stephen.armor_head": "(q.property('stephen:helm') > 0) && q.property('stephen:lit') == 0"
+    },
+    {
+     "controller.render.stephen.armor_head_lit": "(q.property('stephen:helm') > 0) && q.property('stephen:lit') > 0"
+    },
+    {
+     "controller.render.stephen.armor_chest": "(q.property('stephen:chest') > 0) && q.property('stephen:lit') == 0"
+    },
+    {
+     "controller.render.stephen.armor_chest_lit": "(q.property('stephen:chest') > 0) && q.property('stephen:lit') > 0"
+    },
+    {
+     "controller.render.stephen.armor_legs": "(q.property('stephen:legs') > 0) && q.property('stephen:lit') == 0"
+    },
+    {
+     "controller.render.stephen.armor_legs_lit": "(q.property('stephen:legs') > 0) && q.property('stephen:lit') > 0"
+    },
+    {
+     "controller.render.stephen.armor_feet": "(q.property('stephen:feet') > 0) && q.property('stephen:lit') == 0"
+    },
+    {
+     "controller.render.stephen.armor_feet_lit": "(q.property('stephen:feet') > 0) && q.property('stephen:lit') > 0"
+    },
+    {
+     "controller.render.stephen.head_model": "(q.property('stephen:head') > 0 && q.property('stephen:head') < 37) && q.property('stephen:lit') == 0"
+    },
+    {
+     "controller.render.stephen.head_model_lit": "(q.property('stephen:head') > 0 && q.property('stephen:head') < 37) && q.property('stephen:lit') > 0"
+    },
+    {
+     "controller.render.stephen.head_player": "(q.property('stephen:head') == 37) && q.property('stephen:lit') == 0"
+    },
+    {
+     "controller.render.stephen.head_player_lit": "(q.property('stephen:head') == 37) && q.property('stephen:lit') > 0"
+    },
+    {
+     "controller.render.stephen.hand_model": "(q.property('stephen:hand') > 0) && q.property('stephen:lit') == 0"
+    },
+    {
+     "controller.render.stephen.hand_model_lit": "(q.property('stephen:hand') > 0) && q.property('stephen:lit') > 0"
+    },
+    "controller.render.stephen.anchor"
+   ],
+   "spawn_egg": {
+    "base_color": "#6b5236",
+    "overlay_color": "#2b2b2b"
+   }
+  }
+ }
+}
