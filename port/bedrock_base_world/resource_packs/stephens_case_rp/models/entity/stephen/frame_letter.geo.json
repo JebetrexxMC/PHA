@@ -1,0 +1,164 @@
+{
+ "format_version": "1.12.0",
+ "minecraft:geometry": [
+  {
+   "description": {
+    "identifier": "geometry.stephen.frame_letter",
+    "texture_width": 32,
+    "texture_height": 16,
+    "visible_bounds_width": 3,
+    "visible_bounds_height": 3,
+    "visible_bounds_offset": [
+     0,
+     0.75,
+     0
+    ]
+   },
+   "bones": [
+    {
+     "name": "frx",
+     "pivot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "fry",
+     "parent": "frx",
+     "pivot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "spin",
+     "parent": "fry",
+     "pivot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "di_0",
+     "pivot": [
+      0.0,
+      0.0,
+      -5.5
+     ],
+     "parent": "spin",
+     "rotation": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "di_1",
+     "pivot": [
+      0.0,
+      0.0,
+      -5.5
+     ],
+     "parent": "di_0"
+    },
+    {
+     "name": "di_2",
+     "pivot": [
+      0.0,
+      0.0,
+      -5.5
+     ],
+     "parent": "di_1"
+    },
+    {
+     "name": "di_c",
+     "pivot": [
+      0.0,
+      0.0,
+      -5.5
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -5.6,
+        -5.6,
+        -8.3
+       ],
+       "size": [
+        11.2,
+        0.7000000000000002,
+        5.6000000000000005
+       ],
+       "uv": {
+        "south": {
+         "uv": [
+          0,
+          0
+         ],
+         "uv_size": [
+          0.5,
+          4.5
+         ]
+        },
+        "west": {
+         "uv": [
+          0,
+          0
+         ],
+         "uv_size": [
+          0.5,
+          4.5
+         ]
+        },
+        "north": {
+         "uv": [
+          0,
+          0
+         ],
+         "uv_size": [
+          0.5,
+          4.5
+         ]
+        },
+        "east": {
+         "uv": [
+          0,
+          0
+         ],
+         "uv_size": [
+          0.5,
+          4.5
+         ]
+        },
+        "up": {
+         "uv": [
+          16,
+          9
+         ],
+         "uv_size": [
+          16,
+          7
+         ]
+        },
+        "down": {
+         "uv": [
+          0,
+          0
+         ],
+         "uv_size": [
+          16,
+          7
+         ]
+        }
+       }
+      }
+     ],
+     "parent": "di_2"
+    }
+   ]
+  }
+ ]
+}

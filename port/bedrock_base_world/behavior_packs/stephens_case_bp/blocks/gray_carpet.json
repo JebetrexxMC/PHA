@@ -1,0 +1,80 @@
+{
+ "format_version": "1.21.80",
+ "minecraft:block": {
+  "description": {
+   "identifier": "stephen:gray_carpet",
+   "menu_category": {
+    "category": "construction"
+   },
+   "states": {
+    "stephen:v": [
+     0,
+     1
+    ]
+   }
+  },
+  "components": {
+   "minecraft:light_dampening": 0,
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 1
+   },
+   "minecraft:display_name": "tile.stephen:gray_carpet.name",
+   "minecraft:light_emission": 0,
+   "minecraft:geometry": "geometry.stephen.empty",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "stephen_empty",
+     "render_method": "opaque"
+    }
+   },
+   "minecraft:collision_box": false,
+   "minecraft:selection_box": {
+    "origin": [
+     -8,
+     0,
+     -8
+    ],
+    "size": [
+     16,
+     0.5,
+     16
+    ]
+   }
+  },
+  "permutations": [
+   {
+    "condition": "q.block_state('stephen:v') == 0",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.gray_carpet_0",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_gray_concrete",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_gray_concrete",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:collision_box": false,
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       0.5,
+       16
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

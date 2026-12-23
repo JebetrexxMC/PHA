@@ -1,0 +1,58 @@
+{
+ "format_version": 2,
+ "header": {
+  "name": "Stephen's Case BP",
+  "description": "Ported from the Java 1.17.1 horror map by gpg9000",
+  "uuid": "5f1c3a52-7c1e-4f0b-9b8e-1d2a3c4b5e61",
+  "version": [
+   1,
+   0,
+   3
+  ],
+  "min_engine_version": [
+   1,
+   26,
+   70
+  ]
+ },
+ "modules": [
+  {
+   "type": "data",
+   "uuid": "d2e3f4a5-b6c7-4d8e-9f0a-1b2c3d4e5f60",
+   "version": [
+    1,
+    0,
+    3
+   ]
+  },
+  {
+   "type": "script",
+   "language": "javascript",
+   "uuid": "e3f4a5b6-c7d8-4e9f-0a1b-2c3d4e5f6071",
+   "version": [
+    1,
+    0,
+    3
+   ],
+   "entry": "scripts/main.js"
+  }
+ ],
+ "dependencies": [
+  {
+   "uuid": "a7d4e2b1-3c5f-4a69-8e0d-2b1c4d5e6f72",
+   "version": [
+    1,
+    0,
+    3
+   ]
+  },
+  {
+   "module_name": "@minecraft/server",
+   "version": "2.12.0"
+  },
+  {
+   "module_name": "@minecraft/server-ui",
+   "version": "2.4.0"
+  }
+ ]
+}

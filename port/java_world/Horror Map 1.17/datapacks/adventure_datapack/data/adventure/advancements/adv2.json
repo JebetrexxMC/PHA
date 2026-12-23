@@ -1,0 +1,26 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "display": {
+        "title": {
+            "text": "Poison Jar -> Right Click to scare the ghost",
+            "color": "red"
+        },
+        "description": {
+            "text": "You can sacre the ghost by Right clicking the Poison Jar",
+            "color": "green"
+        },
+        "icon": {
+            "item": "minecraft:diamond_sword"
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "imp2": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "parent": "adventure:root"
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/iron_door"
+  },
+  "overrides":
+   [{"predicate":{"custom_model_data":1000},"model":"custom/basementdoor"},{"predicate":{"custom_model_data":1001},"model":"custom/sewersdoor"},{"predicate":{"custom_model_data":1002},"model":"custom/silodoor"},{"predicate":{"custom_model_data":1003},"model":"custom/barndoor"},{"predicate":{"custom_model_data":1004},"model":"custom/barndoorclosed"},{"predicate":{"custom_model_data":1005},"model":"custom/killhouse_door"},{"predicate":{"custom_model_data":1006},"model":"custom/housedoor"},{"predicate":{"custom_model_data":1007},"model":"custom/2floor_door"},{"predicate":{"custom_model_data":1008},"model":"custom/tutorial"}]
+}

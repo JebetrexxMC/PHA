@@ -1,0 +1,48 @@
+{
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"1": "block/table1",
+		"particle": "block/empty"
+	},
+	"elements": [
+		{
+			"from": [0, 13, 0],
+			"to": [16, 16, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 16]},
+			"faces": {
+				"north": {"uv": [16, 0, 0, 5], "texture": "#1"},
+				"east": {"uv": [16, 0, 0, 6.5], "texture": "#1"},
+				"south": {"uv": [16, 0, 0, 5], "texture": "#1"},
+				"west": {"uv": [16, 0, 0, 6.5], "texture": "#1"},
+				"up": {"uv": [0, 9, 16, 0], "texture": "#1"},
+				"down": {"uv": [0, 4.5, 8, 0], "texture": "#1"}
+			}
+		},
+		{
+			"from": [0, 12.5, 0],
+			"to": [16, 13, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 16]},
+			"faces": {
+				"north": {"uv": [16, 0, 0, 1.5], "texture": "#1"},
+				"east": {"uv": [16, 0, 0, 2], "texture": "#1"},
+				"south": {"uv": [16, 0, 0, 1.5], "texture": "#1"},
+				"west": {"uv": [16, 0, 0, 2], "texture": "#1"},
+				"up": {"uv": [0, 4, 8, 0], "texture": "#1"},
+				"down": {"uv": [0, 4, 8, 0], "texture": "#1"}
+			}
+		}
+	],
+	"groups": [0, 1,
+		{
+			"name": "olla",
+			"origin": [8, 8, 8],
+			"children": []
+		},
+		{
+			"name": "olla",
+			"origin": [8, 8, 8],
+			"children": []
+		}
+	]
+}

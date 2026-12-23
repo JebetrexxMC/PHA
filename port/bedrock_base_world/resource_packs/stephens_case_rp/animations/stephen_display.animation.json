@@ -1,0 +1,31 @@
+{
+ "format_version": "1.10.0",
+ "animations": {
+  "animation.stephen.display.orient": {
+   "loop": true,
+   "bones": {
+    "frx": {
+     "rotation": [
+      "q.property('stephen:pitch')",
+      0,
+      0
+     ]
+    },
+    "fry": {
+     "rotation": [
+      0,
+      "-(180 - q.property('stephen:yaw'))",
+      0
+     ]
+    },
+    "spin": {
+     "rotation": [
+      0,
+      0,
+      "-45 * q.property('stephen:rot')"
+     ]
+    }
+   }
+  }
+ }
+}

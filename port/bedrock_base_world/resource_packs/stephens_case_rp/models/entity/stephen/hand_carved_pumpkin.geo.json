@@ -1,0 +1,151 @@
+{
+ "format_version": "1.12.0",
+ "minecraft:geometry": [
+  {
+   "description": {
+    "identifier": "geometry.stephen.hand_carved_pumpkin",
+    "texture_width": 32,
+    "texture_height": 32,
+    "visible_bounds_width": 4,
+    "visible_bounds_height": 4,
+    "visible_bounds_offset": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "bones": [
+    {
+     "name": "rightarm",
+     "pivot": [
+      -5,
+      22,
+      0
+     ]
+    },
+    {
+     "name": "hd_0",
+     "pivot": [
+      -6,
+      14.5,
+      2
+     ],
+     "parent": "rightarm",
+     "rotation": [
+      -15,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "hd_1",
+     "pivot": [
+      -6,
+      14.5,
+      2
+     ],
+     "parent": "hd_0",
+     "rotation": [
+      0,
+      -45,
+      0
+     ]
+    },
+    {
+     "name": "hd_2",
+     "pivot": [
+      -6,
+      14.5,
+      2
+     ],
+     "parent": "hd_1"
+    },
+    {
+     "name": "hd_c",
+     "pivot": [
+      -6,
+      14.5,
+      2
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -9.0,
+        11.5,
+        -1.0
+       ],
+       "size": [
+        6.0,
+        6.0,
+        6.0
+       ],
+       "uv": {
+        "down": {
+         "uv": [
+          0,
+          0
+         ],
+         "uv_size": [
+          16,
+          16
+         ]
+        },
+        "up": {
+         "uv": [
+          0,
+          0
+         ],
+         "uv_size": [
+          16,
+          16
+         ]
+        },
+        "south": {
+         "uv": [
+          16,
+          0
+         ],
+         "uv_size": [
+          16,
+          16
+         ]
+        },
+        "north": {
+         "uv": [
+          0,
+          16
+         ],
+         "uv_size": [
+          16,
+          16
+         ]
+        },
+        "east": {
+         "uv": [
+          0,
+          16
+         ],
+         "uv_size": [
+          16,
+          16
+         ]
+        },
+        "west": {
+         "uv": [
+          0,
+          16
+         ],
+         "uv_size": [
+          16,
+          16
+         ]
+        }
+       }
+      }
+     ],
+     "parent": "hd_2"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "":[ 
+      {
+         "model": "minecraft:block/oak_planks", "weight": 200
+      },
+      {
+         "model": "minecraft:block/oak_planks2", "weight": 10
+      },
+      {
+         "model": "minecraft:block/oak_planks3", "weight": 20
+      },
+      {
+         "model": "minecraft:block/oak_planks4", "weight": 100
+      }
+    ]
+  }
+}

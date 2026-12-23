@@ -1,0 +1,159 @@
+{
+ "format_version": "1.12.0",
+ "minecraft:geometry": [
+  {
+   "description": {
+    "identifier": "geometry.stephen.frame_carved_pumpkin",
+    "texture_width": 32,
+    "texture_height": 32,
+    "visible_bounds_width": 3,
+    "visible_bounds_height": 3,
+    "visible_bounds_offset": [
+     0,
+     0.75,
+     0
+    ]
+   },
+   "bones": [
+    {
+     "name": "frx",
+     "pivot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "fry",
+     "parent": "frx",
+     "pivot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "spin",
+     "parent": "fry",
+     "pivot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "di_0",
+     "pivot": [
+      0.0,
+      0.0,
+      -0.5
+     ],
+     "parent": "spin"
+    },
+    {
+     "name": "di_1",
+     "pivot": [
+      0.0,
+      0.0,
+      -0.5
+     ],
+     "parent": "di_0"
+    },
+    {
+     "name": "di_2",
+     "pivot": [
+      0.0,
+      0.0,
+      -0.5
+     ],
+     "parent": "di_1"
+    },
+    {
+     "name": "di_c",
+     "pivot": [
+      0.0,
+      0.0,
+      -0.5
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -2.0,
+        -2.0,
+        -2.5
+       ],
+       "size": [
+        4.0,
+        4.0,
+        4.0
+       ],
+       "uv": {
+        "down": {
+         "uv": [
+          0,
+          0
+         ],
+         "uv_size": [
+          16,
+          16
+         ]
+        },
+        "up": {
+         "uv": [
+          0,
+          0
+         ],
+         "uv_size": [
+          16,
+          16
+         ]
+        },
+        "south": {
+         "uv": [
+          16,
+          0
+         ],
+         "uv_size": [
+          16,
+          16
+         ]
+        },
+        "north": {
+         "uv": [
+          0,
+          16
+         ],
+         "uv_size": [
+          16,
+          16
+         ]
+        },
+        "east": {
+         "uv": [
+          0,
+          16
+         ],
+         "uv_size": [
+          16,
+          16
+         ]
+        },
+        "west": {
+         "uv": [
+          0,
+          16
+         ],
+         "uv_size": [
+          16,
+          16
+         ]
+        }
+       }
+      }
+     ],
+     "parent": "di_2"
+    }
+   ]
+  }
+ ]
+}

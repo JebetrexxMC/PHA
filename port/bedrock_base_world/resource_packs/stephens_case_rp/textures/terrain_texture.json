@@ -1,0 +1,327 @@
+{
+ "resource_pack_name": "stephen",
+ "texture_name": "atlas.terrain",
+ "padding": 8,
+ "num_mip_levels": 4,
+ "texture_data": {
+  "stephen_empty": {
+   "textures": "textures/stephen/empty"
+  },
+  "st_block_red_nether_bricks": {
+   "textures": "textures/stephen/block/red_nether_bricks"
+  },
+  "st_block_sofa1": {
+   "textures": "textures/stephen/block/sofa1"
+  },
+  "st_block_sofa2": {
+   "textures": "textures/stephen/block/sofa2"
+  },
+  "st_block_sofa3": {
+   "textures": "textures/stephen/block/sofa3"
+  },
+  "st_block_birch_planks": {
+   "textures": "textures/stephen/block/birch_planks"
+  },
+  "st_block_kitchen5": {
+   "textures": "textures/stephen/block/kitchen5"
+  },
+  "st_block_kitchen6": {
+   "textures": "textures/stephen/block/kitchen6"
+  },
+  "st_block_kitchen7": {
+   "textures": "textures/stephen/block/kitchen7"
+  },
+  "st_block_kitchen8": {
+   "textures": "textures/stephen/block/kitchen8"
+  },
+  "st_block_lantern1": {
+   "textures": "textures/stephen/block/lantern1"
+  },
+  "st_block_eatchair1": {
+   "textures": "textures/stephen/block/eatchair1"
+  },
+  "st_block_table5": {
+   "textures": "textures/stephen/block/table5"
+  },
+  "st_block_piano1": {
+   "textures": "textures/stephen/block/piano1"
+  },
+  "st_block_piano2": {
+   "textures": "textures/stephen/block/piano2"
+  },
+  "st_block_piano3": {
+   "textures": "textures/stephen/block/piano3"
+  },
+  "st_block_piano4": {
+   "textures": "textures/stephen/block/piano4"
+  },
+  "st_block_eattable2": {
+   "textures": "textures/stephen/block/eattable2"
+  },
+  "st_block_eattable1": {
+   "textures": "textures/stephen/block/eattable1"
+  },
+  "st_block_diorite": {
+   "textures": "textures/stephen/block/diorite"
+  },
+  "st_block_carchair1": {
+   "textures": "textures/stephen/block/carchair1"
+  },
+  "st_block_table3": {
+   "textures": "textures/stephen/block/table3"
+  },
+  "st_block_police3": {
+   "textures": "textures/stephen/block/police3"
+  },
+  "st_block_curtain": {
+   "textures": "textures/stephen/block/curtain"
+  },
+  "st_block_carchair2": {
+   "textures": "textures/stephen/block/carchair2"
+  },
+  "st_block_light_gray_wool": {
+   "textures": "textures/stephen/block/light_gray_wool"
+  },
+  "st_block_police6": {
+   "textures": "textures/stephen/block/police6"
+  },
+  "st_block_police7": {
+   "textures": "textures/stephen/block/police7"
+  },
+  "st_block_irondoor2": {
+   "textures": "textures/stephen/block/irondoor2"
+  },
+  "st_block_irondoor1": {
+   "textures": "textures/stephen/block/irondoor1"
+  },
+  "st_block_irondoor3": {
+   "textures": "textures/stephen/block/irondoor3"
+  },
+  "st_block_fridge": {
+   "textures": "textures/stephen/block/fridge"
+  },
+  "st_block_basement": {
+   "textures": "textures/stephen/block/basement"
+  },
+  "st_block_kitchen1": {
+   "textures": "textures/stephen/block/kitchen1"
+  },
+  "st_block_toilet_blood": {
+   "textures": "textures/stephen/block/toilet_blood"
+  },
+  "st_block_chair2": {
+   "textures": "textures/stephen/block/chair2"
+  },
+  "st_block_white_wool_mc": {
+   "textures": "textures/stephen/block/white_wool_mc"
+  },
+  "st_block_bed": {
+   "textures": "textures/stephen/block/bed"
+  },
+  "st_block_table1": {
+   "textures": "textures/stephen/block/table1"
+  },
+  "st_block_table4": {
+   "textures": "textures/stephen/block/table4"
+  },
+  "st_block__missing": {
+   "textures": "textures/stephen/block/#missing"
+  },
+  "st_block_pot": {
+   "textures": "textures/stephen/block/pot"
+  },
+  "st_block_pot2": {
+   "textures": "textures/stephen/block/pot2"
+  },
+  "st_block_police_siren2": {
+   "textures": "textures/stephen/block/police_siren2"
+  },
+  "st_block_quartz_block_top": {
+   "textures": "textures/stephen/block/quartz_block_top"
+  },
+  "st_block_floor": {
+   "textures": "textures/stephen/block/floor"
+  },
+  "st_block_eatchair2": {
+   "textures": "textures/stephen/block/eatchair2"
+  },
+  "st_block_kitchen10": {
+   "textures": "textures/stephen/block/kitchen10"
+  },
+  "st_block_gray_concrete": {
+   "textures": "textures/stephen/block/gray_concrete"
+  },
+  "st_block_oak_planks": {
+   "textures": "textures/stephen/block/oak_planks"
+  },
+  "st_block_grass_block_dark": {
+   "textures": "textures/stephen/block/grass_block_dark"
+  },
+  "st_block_kitchen11": {
+   "textures": "textures/stephen/block/kitchen11"
+  },
+  "st_block_lantern_effects": {
+   "textures": "textures/stephen/block/lantern_effects"
+  },
+  "st_block_lantern2": {
+   "textures": "textures/stephen/block/lantern2"
+  },
+  "st_block_lantern4": {
+   "textures": "textures/stephen/block/lantern4"
+  },
+  "st_block_fridge2": {
+   "textures": "textures/stephen/block/fridge2"
+  },
+  "st_block_fridge3": {
+   "textures": "textures/stephen/block/fridge3"
+  },
+  "st_block_camera2": {
+   "textures": "textures/stephen/block/camera2"
+  },
+  "st_block_table2": {
+   "textures": "textures/stephen/block/table2"
+  },
+  "st_block_table2_1": {
+   "textures": "textures/stephen/block/table2.1"
+  },
+  "st_block_chair3": {
+   "textures": "textures/stephen/block/chair3"
+  },
+  "st_block_book3": {
+   "textures": "textures/stephen/block/book3"
+  },
+  "st_block_book7": {
+   "textures": "textures/stephen/block/book7"
+  },
+  "st_block_book5": {
+   "textures": "textures/stephen/block/book5"
+  },
+  "st_block_book2": {
+   "textures": "textures/stephen/block/book2"
+  },
+  "st_block_book1": {
+   "textures": "textures/stephen/block/book1"
+  },
+  "st_block_eattable3": {
+   "textures": "textures/stephen/block/eattable3"
+  },
+  "st_block_piano_chair": {
+   "textures": "textures/stephen/block/piano_chair"
+  },
+  "st_block_book4": {
+   "textures": "textures/stephen/block/book4"
+  },
+  "st_block_book8": {
+   "textures": "textures/stephen/block/book8"
+  },
+  "st_block_book6": {
+   "textures": "textures/stephen/block/book6"
+  },
+  "st_block_jungle_planks": {
+   "textures": "textures/stephen/block/jungle_planks"
+  },
+  "st_block_paint": {
+   "textures": "textures/stephen/block/paint"
+  },
+  "st_block_toilet_mirror": {
+   "textures": "textures/stephen/block/toilet_mirror"
+  },
+  "st_block_camera3": {
+   "textures": "textures/stephen/block/camera3"
+  },
+  "st_block_kitchen9": {
+   "textures": "textures/stephen/block/kitchen9"
+  },
+  "st_block_kitchen13": {
+   "textures": "textures/stephen/block/kitchen13"
+  },
+  "st_block_police_siren": {
+   "textures": "textures/stephen/block/police_siren"
+  },
+  "st_block_kitchen2": {
+   "textures": "textures/stephen/block/kitchen2"
+  },
+  "st_block_kitchen3": {
+   "textures": "textures/stephen/block/kitchen3"
+  },
+  "st_block_kitchen4": {
+   "textures": "textures/stephen/block/kitchen4"
+  },
+  "stephen_var_oak_planks": {
+   "textures": {
+    "variations": [
+     {
+      "path": "textures/stephen/block/oak_planks",
+      "weight": 200
+     },
+     {
+      "path": "textures/stephen/block/oak_planks2",
+      "weight": 10
+     },
+     {
+      "path": "textures/stephen/block/oak_planks3",
+      "weight": 20
+     },
+     {
+      "path": "textures/stephen/block/oak_planks4",
+      "weight": 100
+     }
+    ]
+   }
+  },
+  "stephen_var_birch_planks": {
+   "textures": {
+    "variations": [
+     {
+      "path": "textures/stephen/block/birch_planks",
+      "weight": 60
+     },
+     {
+      "path": "textures/stephen/block/birch_planks2",
+      "weight": 230
+     },
+     {
+      "path": "textures/stephen/block/birch_planks3",
+      "weight": 10
+     }
+    ]
+   }
+  },
+  "stephen_var_cobblestone": {
+   "textures": {
+    "variations": [
+     {
+      "path": "textures/stephen/block/cobblestone",
+      "weight": 55
+     },
+     {
+      "path": "textures/stephen/block/cobblestone2",
+      "weight": 15
+     },
+     {
+      "path": "textures/stephen/block/cobblestone3",
+      "weight": 30
+     }
+    ]
+   }
+  },
+  "stephen_var_polished_diorite": {
+   "textures": {
+    "variations": [
+     {
+      "path": "textures/stephen/block/polished_diorite",
+      "weight": 55
+     },
+     {
+      "path": "textures/stephen/block/polished_diorite2",
+      "weight": 35
+     },
+     {
+      "path": "textures/stephen/block/polished_diorite3",
+      "weight": 10
+     }
+    ]
+   }
+  }
+ }
+}

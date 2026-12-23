@@ -1,0 +1,29 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "display": {
+        "title": {
+            "text": "Horror Map",
+            "color": "red",
+            "bold": true,
+            "italic": true
+        },
+        "description": {
+            "text": "The fun Begins...",
+            "color": "gold",
+            "italic": true
+        },
+        "icon": {
+            "item": "minecraft:emerald"
+        },
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false,
+        "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+    },
+    "criteria": {
+        "t1": {
+            "trigger": "minecraft:impossible"
+        }
+    }
+}

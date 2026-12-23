@@ -1,0 +1,18 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:item": {
+  "description": {
+   "identifier": "stephen:silokey",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "stephen_silokey",
+   "minecraft:display_name": {
+    "value": "§r§7§lSilo Key"
+   },
+   "minecraft:max_stack_size": 64
+  }
+ }
+}

@@ -1,0 +1,260 @@
+{
+ "format_version": "1.21.80",
+ "minecraft:block": {
+  "description": {
+   "identifier": "stephen:purpur_stairs",
+   "menu_category": {
+    "category": "construction"
+   },
+   "states": {
+    "stephen:v": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  "components": {
+   "minecraft:light_dampening": 0,
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 1
+   },
+   "minecraft:display_name": "tile.stephen:purpur_stairs.name",
+   "minecraft:light_emission": 0,
+   "minecraft:geometry": "geometry.stephen.empty",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "stephen_empty",
+     "render_method": "opaque"
+    }
+   },
+   "minecraft:collision_box": {
+    "origin": [
+     -8,
+     0,
+     -8
+    ],
+    "size": [
+     16,
+     16,
+     16
+    ]
+   },
+   "minecraft:selection_box": {
+    "origin": [
+     -8,
+     0,
+     -8
+    ],
+    "size": [
+     16,
+     16,
+     16
+    ]
+   }
+  },
+  "permutations": [
+   {
+    "condition": "q.block_state('stephen:v') == 0",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.purpur_stairs_0",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_eattable3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_table4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_eattable3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 1",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.purpur_stairs_1",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_eattable3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_table4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_eattable3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 2",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.purpur_stairs_2",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_eattable3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_table4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_eattable3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 3",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.purpur_stairs_3",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_eattable3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_table4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_eattable3",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

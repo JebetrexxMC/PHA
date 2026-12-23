@@ -1,0 +1,158 @@
+{
+ "format_version": "1.21.80",
+ "minecraft:block": {
+  "description": {
+   "identifier": "stephen:dead_bubble_coral_wall_fan",
+   "menu_category": {
+    "category": "construction"
+   },
+   "states": {
+    "stephen:v": [
+     0,
+     1
+    ]
+   }
+  },
+  "components": {
+   "minecraft:light_dampening": 0,
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 1
+   },
+   "minecraft:display_name": "tile.stephen:dead_bubble_coral_wall_fan.name",
+   "minecraft:light_emission": 0,
+   "minecraft:geometry": "geometry.stephen.empty",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "stephen_empty",
+     "render_method": "opaque"
+    }
+   },
+   "minecraft:collision_box": {
+    "origin": [
+     1.5999999999999979,
+     1.0013796256301832,
+     -7.31458
+    ],
+    "size": [
+     6.400000000000002,
+     14.998620374369818,
+     14.076555973444371
+    ]
+   },
+   "minecraft:selection_box": {
+    "origin": [
+     1.5999999999999979,
+     1.0013796256301832,
+     -7.31458
+    ],
+    "size": [
+     6.400000000000002,
+     14.998620374369818,
+     14.076555973444371
+    ]
+   }
+  },
+  "permutations": [
+   {
+    "condition": "q.block_state('stephen:v') == 0",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.dead_bubble_coral_wall_fan_0",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_carchair1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_carchair2",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_carchair1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       1.5999999999999979,
+       1.0013796256301832,
+       -7.31458
+      ],
+      "size": [
+       6.400000000000002,
+       14.998620374369818,
+       14.076555973444371
+      ]
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       1.5999999999999979,
+       1.0013796256301832,
+       -7.31458
+      ],
+      "size": [
+       6.400000000000002,
+       14.998620374369818,
+       14.076555973444371
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 1",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.dead_bubble_coral_wall_fan_1",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_carchair1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_carchair2",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_carchair1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       1.0013796256301832,
+       -6.76197597344437
+      ],
+      "size": [
+       6.4,
+       14.998620374369818,
+       14.07655597344437
+      ]
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       1.0013796256301832,
+       -6.76197597344437
+      ],
+      "size": [
+       6.4,
+       14.998620374369818,
+       14.07655597344437
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

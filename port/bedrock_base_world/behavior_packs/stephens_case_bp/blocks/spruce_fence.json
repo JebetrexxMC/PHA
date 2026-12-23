@@ -1,0 +1,94 @@
+{
+ "format_version": "1.21.80",
+ "minecraft:block": {
+  "description": {
+   "identifier": "stephen:spruce_fence",
+   "menu_category": {
+    "category": "construction"
+   },
+   "states": {
+    "stephen:v": [
+     0,
+     1
+    ]
+   }
+  },
+  "components": {
+   "minecraft:light_dampening": 0,
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 1
+   },
+   "minecraft:display_name": "tile.stephen:spruce_fence.name",
+   "minecraft:light_emission": 0,
+   "minecraft:geometry": "geometry.stephen.empty",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "stephen_empty",
+     "render_method": "alpha_test"
+    }
+   },
+   "minecraft:collision_box": {
+    "origin": [
+     -7.51353170879758,
+     0,
+     -6.513532301026326
+    ],
+    "size": [
+     14.32706341759516,
+     16,
+     14.248202233137675
+    ]
+   },
+   "minecraft:selection_box": {
+    "origin": [
+     -7.51353170879758,
+     0,
+     -6.513532301026326
+    ],
+    "size": [
+     14.32706341759516,
+     16,
+     14.248202233137675
+    ]
+   }
+  },
+  "permutations": [
+   {
+    "condition": "q.block_state('stephen:v') == 0",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.empty",
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "stephen_empty",
+       "render_method": "alpha_test"
+      }
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -7.51353170879758,
+       0,
+       -6.513532301026326
+      ],
+      "size": [
+       14.32706341759516,
+       16,
+       14.248202233137675
+      ]
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -7.51353170879758,
+       0,
+       -6.513532301026326
+      ],
+      "size": [
+       14.32706341759516,
+       16,
+       14.248202233137675
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

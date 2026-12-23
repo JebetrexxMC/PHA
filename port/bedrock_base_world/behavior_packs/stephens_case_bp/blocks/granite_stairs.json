@@ -1,0 +1,167 @@
+{
+ "format_version": "1.21.80",
+ "minecraft:block": {
+  "description": {
+   "identifier": "stephen:granite_stairs",
+   "menu_category": {
+    "category": "construction"
+   },
+   "states": {
+    "stephen:v": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  "components": {
+   "minecraft:light_dampening": 0,
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 1
+   },
+   "minecraft:display_name": "tile.stephen:granite_stairs.name",
+   "minecraft:light_emission": 0,
+   "minecraft:geometry": "geometry.stephen.empty",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "stephen_empty",
+     "render_method": "alpha_test"
+    }
+   },
+   "minecraft:collision_box": {
+    "origin": [
+     -8,
+     0,
+     -8
+    ],
+    "size": [
+     15.778168897449152,
+     16,
+     16
+    ]
+   },
+   "minecraft:selection_box": {
+    "origin": [
+     -8,
+     0,
+     -8
+    ],
+    "size": [
+     15.778168897449152,
+     16,
+     16
+    ]
+   }
+  },
+  "permutations": [
+   {
+    "condition": "q.block_state('stephen:v') == 0",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.empty",
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "stephen_empty",
+       "render_method": "alpha_test"
+      }
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       15.778168897449152,
+       16,
+       16
+      ]
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       15.778168897449152,
+       16,
+       16
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 1",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.empty",
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "stephen_empty",
+       "render_method": "alpha_test"
+      }
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       15.778168897449152
+      ]
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       15.778168897449152
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 2",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.empty",
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "stephen_empty",
+       "render_method": "alpha_test"
+      }
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -8,
+       0,
+       -7.778168897449151
+      ],
+      "size": [
+       16,
+       16,
+       15.778168897449152
+      ]
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -8,
+       0,
+       -7.778168897449151
+      ],
+      "size": [
+       16,
+       16,
+       15.778168897449152
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

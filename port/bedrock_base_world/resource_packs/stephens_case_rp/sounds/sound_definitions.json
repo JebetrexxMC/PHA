@@ -1,0 +1,522 @@
+{
+ "format_version": "1.20.20",
+ "sound_definitions": {
+  "police.ambient": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/police/ambient",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "police.siren": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/police/siren",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "doors.open": {
+   "category": "block",
+   "sounds": [
+    {
+     "name": "sounds/doors/open",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "doors.locked": {
+   "category": "block",
+   "sounds": [
+    {
+     "name": "sounds/doors/locked",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.jumpscare": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/jumpscare",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.tension": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/tension",
+     "volume": 1.0,
+     "load_on_low_memory": true,
+     "stream": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.girl": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/girl",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.loudscream": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/loudscream",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.running": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/running",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.painfulscream": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/painfulscream",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.steps": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/steps",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.bandage": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/bandage",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.violintension": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/violintension",
+     "volume": 1.0,
+     "load_on_low_memory": true,
+     "stream": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.windowknock": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/windowknock",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.car": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/car",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.deep_breath": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/deep_breath",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.background": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/background",
+     "volume": 1.0,
+     "load_on_low_memory": true,
+     "stream": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.scare": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/scare",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.drag": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/drag",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.jumpscare2": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/jumpscare2",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.jumpscare3": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/jumpscare3",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.chase": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/chase",
+     "volume": 1.0,
+     "load_on_low_memory": true,
+     "stream": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.slam": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/slam",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.breeze": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/breeze",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.ghost_hurt": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/ghost_hurt",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.ghost_hurt2": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/ghost_hurt2",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.piano": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/piano",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.piano2": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/piano2",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.hardpiano": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/hardpiano",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.laugh": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/laugh",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.sing": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/sing",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.water_drop": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/water_drop",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.monster_breath": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/monster_breath",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.light_on": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/light_on",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.tense_music": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/tense_music",
+     "volume": 1.0,
+     "load_on_low_memory": true,
+     "stream": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.chase2": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/chase2",
+     "volume": 1.0,
+     "load_on_low_memory": true,
+     "stream": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.car_on": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/car_on",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.car_passby": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/car_passby",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.end_theme": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/end_theme",
+     "volume": 1.0,
+     "load_on_low_memory": true,
+     "stream": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.car_stop1": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/car_stop1",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "horror.car_stop2": {
+   "category": "ambient",
+   "sounds": [
+    {
+     "name": "sounds/horror/car_stop2",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ],
+   "min_distance": 0.0,
+   "max_distance": 64.0
+  },
+  "stephen.challenge_complete": {
+   "category": "ui",
+   "sounds": [
+    {
+     "name": "sounds/stephen/challenge_complete",
+     "volume": 1.0
+    }
+   ]
+  },
+  "stephen.player_breath": {
+   "category": "player",
+   "sounds": [
+    {
+     "name": "sounds/horror/deep_breath",
+     "volume": 1.0
+    }
+   ]
+  }
+ }
+}

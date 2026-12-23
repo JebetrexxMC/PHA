@@ -1,0 +1,19 @@
+{
+ "format_version": "1.21.40",
+ "oak_planks": {
+  "textures": "stephen_var_oak_planks",
+  "sound": "wood"
+ },
+ "birch_planks": {
+  "textures": "stephen_var_birch_planks",
+  "sound": "wood"
+ },
+ "cobblestone": {
+  "textures": "stephen_var_cobblestone",
+  "sound": "stone"
+ },
+ "polished_diorite": {
+  "textures": "stephen_var_polished_diorite",
+  "sound": "stone"
+ }
+}

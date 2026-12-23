@@ -1,0 +1,19 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:item": {
+  "description": {
+   "identifier": "stephen:hiddenitem",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "stephen_hiddenitem",
+   "minecraft:display_name": {
+    "value": "§r§d§lTeddy Bear"
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:glint": false
+  }
+ }
+}

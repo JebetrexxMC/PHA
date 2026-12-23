@@ -1,0 +1,24 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:item": {
+  "description": {
+   "identifier": "stephen:flash",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "stephen_flash",
+   "minecraft:display_name": {
+    "value": "§r§7§lCamera"
+   },
+   "minecraft:max_stack_size": 1,
+   "stephen:usable": {},
+   "minecraft:use_modifiers": {
+    "use_duration": 0.05,
+    "movement_modifier": 1.0
+   },
+   "minecraft:hand_equipped": true
+  }
+ }
+}

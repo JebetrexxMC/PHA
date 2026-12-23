@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/coal"
+  },
+  "overrides":
+   [{"predicate":{"custom_model_data":1000},"model":"custom/jack"},{"predicate":{"custom_model_data":1101},"model":"custom/jackdrive1"},{"predicate":{"custom_model_data":1102},"model":"custom/jackdrive2"},{"predicate":{"custom_model_data":1103},"model":"custom/jackdrive3"},{"predicate":{"custom_model_data":1104},"model":"custom/jackdrive4"},{"predicate":{"custom_model_data":1201},"model":"custom/jackblood1"},{"predicate":{"custom_model_data":1202},"model":"custom/jackblood2"},{"predicate":{"custom_model_data":1203},"model":"custom/jackblood3"},{"predicate":{"custom_model_data":2000},"model":"custom/boots"}]
+}

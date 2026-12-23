@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "minecraft:item/iron_hoe"
+  },
+  "overrides":
+   [{"predicate":{"custom_model_data":1000},"model":"custom/deadgirl"},{"predicate":{"custom_model_data":1001},"model":"custom/deadgirl2"}]
+}

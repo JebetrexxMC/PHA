@@ -1,0 +1,56 @@
+{
+ "format_version": "1.10.0",
+ "animations": {
+  "animation.stephen.stand.pose": {
+   "loop": true,
+   "bones": {
+    "head": {
+     "rotation": [
+      "q.property('stephen:hx')",
+      "q.property('stephen:hy')",
+      "q.property('stephen:hz')"
+     ]
+    },
+    "body": {
+     "rotation": [
+      "q.property('stephen:bx')",
+      "q.property('stephen:by')",
+      "q.property('stephen:bz')"
+     ]
+    },
+    "leftarm": {
+     "rotation": [
+      "q.property('stephen:lax')",
+      "q.property('stephen:lay')",
+      "q.property('stephen:laz')"
+     ]
+    },
+    "rightarm": {
+     "rotation": [
+      "q.property('stephen:rax')",
+      "q.property('stephen:ray')",
+      "q.property('stephen:raz')"
+     ]
+    },
+    "leftleg": {
+     "rotation": [
+      "q.property('stephen:llx')",
+      "q.property('stephen:lly')",
+      "q.property('stephen:llz')"
+     ]
+    },
+    "rightleg": {
+     "rotation": [
+      "q.property('stephen:rlx')",
+      "q.property('stephen:rly')",
+      "q.property('stephen:rlz')"
+     ]
+    }
+   }
+  },
+  "animation.stephen.stand.small": {
+   "loop": true,
+   "bones": {}
+  }
+ }
+}

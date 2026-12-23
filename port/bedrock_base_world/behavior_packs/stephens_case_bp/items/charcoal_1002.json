@@ -1,0 +1,18 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:item": {
+  "description": {
+   "identifier": "stephen:charcoal_1002",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "stephen_charcoal_1002",
+   "minecraft:display_name": {
+    "value": "Charcoal"
+   },
+   "minecraft:max_stack_size": 64
+  }
+ }
+}

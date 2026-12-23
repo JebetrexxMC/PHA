@@ -1,0 +1,28 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "display": {
+        "title": {
+            "text": "First-Aid Kit -> Right Click to Heal",
+            "color": "red",
+            "bold": false
+        },
+        "description": {
+            "text": "Press Right Click for a slow Healing while holding a First-Aid Kit",
+            "color": "green",
+            "italic": false
+        },
+        "icon": {
+            "item": "minecraft:diamond_axe"
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "imp": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "parent": "adventure:root"
+}

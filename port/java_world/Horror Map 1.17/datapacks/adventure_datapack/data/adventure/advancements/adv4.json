@@ -1,0 +1,26 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "display": {
+        "title": {
+            "text": "The ghost is afraid of light",
+            "color": "red"
+        },
+        "description": {
+            "text": "The ghost won't come close to any light source",
+            "color": "green"
+        },
+        "icon": {
+            "item": "minecraft:iron_ingot"
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "imp4": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "parent": "adventure:root"
+}

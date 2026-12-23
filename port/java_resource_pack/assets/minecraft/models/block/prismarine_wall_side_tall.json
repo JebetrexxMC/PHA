@@ -1,0 +1,22 @@
+{
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "block/light_gray_wool",
+		"particle": "block/light_gray_wool"
+	},
+	"elements": [
+		{
+			"from": [2, 0, 0],
+			"to": [15, 16, 13],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"east": {"uv": [1.5, 0, 16, 16], "texture": "#0"},
+				"south": {"uv": [1, 0, 15.5, 16], "texture": "#0"},
+				"west": {"uv": [0, 0, 14.5, 16], "texture": "#0"},
+				"up": {"uv": [0, 0, 8, 6], "texture": "#0"},
+				"down": {"uv": [0, 0, 8, 6], "texture": "#0"}
+			}
+		}
+	]
+}

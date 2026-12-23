@@ -1,0 +1,176 @@
+{
+ "format_version": "1.21.80",
+ "minecraft:block": {
+  "description": {
+   "identifier": "stephen:lantern",
+   "menu_category": {
+    "category": "construction"
+   },
+   "states": {
+    "stephen:v": [
+     0,
+     1
+    ]
+   }
+  },
+  "components": {
+   "minecraft:light_dampening": 0,
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 1
+   },
+   "minecraft:display_name": "tile.stephen:lantern.name",
+   "minecraft:light_emission": 15,
+   "minecraft:geometry": "geometry.stephen.empty",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "stephen_empty",
+     "render_method": "opaque"
+    }
+   },
+   "minecraft:collision_box": {
+    "origin": [
+     -4,
+     0,
+     -4
+    ],
+    "size": [
+     8,
+     16,
+     8
+    ]
+   },
+   "minecraft:selection_box": {
+    "origin": [
+     -4,
+     0,
+     -4
+    ],
+    "size": [
+     8,
+     16,
+     8
+    ]
+   }
+  },
+  "permutations": [
+   {
+    "condition": "q.block_state('stephen:v') == 0",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.lantern_0",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_lantern_effects",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_lantern1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m2": {
+       "texture": "st_block_lantern2",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m3": {
+       "texture": "st_block_lantern4",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_lantern_effects",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -4,
+       0,
+       -4
+      ],
+      "size": [
+       8,
+       16,
+       8
+      ]
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -4,
+       0,
+       -4
+      ],
+      "size": [
+       8,
+       16,
+       8
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('stephen:v') == 1",
+    "components": {
+     "minecraft:geometry": "geometry.stephen.lantern_1",
+     "minecraft:material_instances": {
+      "m0": {
+       "texture": "st_block_lantern_effects",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m1": {
+       "texture": "st_block_lantern1",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "m2": {
+       "texture": "st_block_lantern2",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      },
+      "*": {
+       "texture": "st_block_lantern_effects",
+       "render_method": "opaque",
+       "ambient_occlusion": false,
+       "face_dimming": true
+      }
+     },
+     "minecraft:collision_box": {
+      "origin": [
+       -4,
+       0,
+       -4
+      ],
+      "size": [
+       8,
+       11.5,
+       8
+      ]
+     },
+     "minecraft:selection_box": {
+      "origin": [
+       -4,
+       0,
+       -4
+      ],
+      "size": [
+       8,
+       11.5,
+       8
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

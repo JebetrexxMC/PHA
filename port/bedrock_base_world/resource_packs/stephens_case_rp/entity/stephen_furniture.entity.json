@@ -1,0 +1,58 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "stephen:furniture",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "t0": "textures/stephen/furniture/furn_0",
+    "t1": "textures/stephen/furniture/furn_1",
+    "t2": "textures/stephen/furniture/furn_2",
+    "t3": "textures/stephen/furniture/furn_3",
+    "t4": "textures/stephen/furniture/furn_4",
+    "t5": "textures/stephen/furniture/furn_5",
+    "t6": "textures/stephen/furniture/furn_6",
+    "t7": "textures/stephen/furniture/furn_7",
+    "t8": "textures/stephen/furniture/furn_8",
+    "t9": "textures/stephen/furniture/furn_9",
+    "t10": "textures/stephen/furniture/furn_10",
+    "t11": "textures/stephen/furniture/furn_11",
+    "t12": "textures/stephen/furniture/furn_12",
+    "t13": "textures/stephen/furniture/furn_13",
+    "t14": "textures/stephen/furniture/furn_14",
+    "t15": "textures/stephen/furniture/furn_15",
+    "t16": "textures/stephen/furniture/furn_16",
+    "t17": "textures/stephen/furniture/furn_17",
+    "t18": "textures/stephen/furniture/furn_18",
+    "t19": "textures/stephen/furniture/furn_19"
+   },
+   "geometry": {
+    "g0": "geometry.stephen.furn_0",
+    "g1": "geometry.stephen.furn_1",
+    "g2": "geometry.stephen.furn_2",
+    "g3": "geometry.stephen.furn_3",
+    "g4": "geometry.stephen.furn_4",
+    "g5": "geometry.stephen.furn_5",
+    "g6": "geometry.stephen.furn_6",
+    "g7": "geometry.stephen.furn_7",
+    "g8": "geometry.stephen.furn_8",
+    "g9": "geometry.stephen.furn_9",
+    "g10": "geometry.stephen.furn_10",
+    "g11": "geometry.stephen.furn_11",
+    "g12": "geometry.stephen.furn_12",
+    "g13": "geometry.stephen.furn_13",
+    "g14": "geometry.stephen.furn_14",
+    "g15": "geometry.stephen.furn_15",
+    "g16": "geometry.stephen.furn_16",
+    "g17": "geometry.stephen.furn_17",
+    "g18": "geometry.stephen.furn_18",
+    "g19": "geometry.stephen.furn_19"
+   },
+   "render_controllers": [
+    "controller.render.stephen.furniture"
+   ]
+  }
+ }
+}

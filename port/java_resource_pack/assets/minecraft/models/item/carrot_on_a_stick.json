@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/handheld_rod",
+  "textures": {
+    "layer0": "minecraft:item/carrot_on_a_stick"
+  },
+  "overrides":
+   [{"predicate":{"custom_model_data":1000},"model":"custom/camera"},{"predicate":{"custom_model_data":2000},"model":"custom/firstaid"},{"predicate":{"custom_model_data":3000},"model":"custom/poisonjar"}] 	
+}

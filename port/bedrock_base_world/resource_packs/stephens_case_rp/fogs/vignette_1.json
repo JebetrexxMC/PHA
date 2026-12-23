@@ -1,0 +1,16 @@
+{
+ "format_version": "1.16.100",
+ "minecraft:fog_settings": {
+  "description": {
+   "identifier": "stephen:vignette_1"
+  },
+  "distance": {
+   "air": {
+    "fog_start": 30,
+    "fog_end": 96,
+    "fog_color": "#4a0606",
+    "render_distance_type": "fixed"
+   }
+  }
+ }
+}

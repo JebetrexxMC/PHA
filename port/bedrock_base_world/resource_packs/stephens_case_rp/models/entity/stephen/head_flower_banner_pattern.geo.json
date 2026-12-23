@@ -1,0 +1,106 @@
+{
+ "format_version": "1.12.0",
+ "minecraft:geometry": [
+  {
+   "description": {
+    "identifier": "geometry.stephen.head_flower_banner_pattern",
+    "texture_width": 16,
+    "texture_height": 16,
+    "visible_bounds_width": 6,
+    "visible_bounds_height": 6,
+    "visible_bounds_offset": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "bones": [
+    {
+     "name": "head",
+     "pivot": [
+      0,
+      24,
+      0
+     ]
+    },
+    {
+     "name": "hi_0",
+     "pivot": [
+      0.0,
+      36.125,
+      -4.375
+     ],
+     "parent": "head"
+    },
+    {
+     "name": "hi_1",
+     "pivot": [
+      0.0,
+      36.125,
+      -4.375
+     ],
+     "parent": "hi_0",
+     "rotation": [
+      0,
+      -180,
+      0
+     ]
+    },
+    {
+     "name": "hi_2",
+     "pivot": [
+      0.0,
+      36.125,
+      -4.375
+     ],
+     "parent": "hi_1"
+    },
+    {
+     "name": "hi_c",
+     "pivot": [
+      0.0,
+      36.125,
+      -4.375
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -5.0,
+        31.125,
+        -4.6875
+       ],
+       "size": [
+        10.0,
+        10.0,
+        0.625
+       ],
+       "uv": {
+        "south": {
+         "uv": [
+          16,
+          0
+         ],
+         "uv_size": [
+          -16,
+          16
+         ]
+        },
+        "north": {
+         "uv": [
+          0,
+          0
+         ],
+         "uv_size": [
+          16,
+          16
+         ]
+        }
+       }
+      }
+     ],
+     "parent": "hi_2"
+    }
+   ]
+  }
+ ]
+}

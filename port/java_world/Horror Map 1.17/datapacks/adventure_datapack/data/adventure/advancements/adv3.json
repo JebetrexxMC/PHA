@@ -1,0 +1,26 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "display": {
+        "title": {
+            "text": "Camera -> Right Click to use flash",
+            "color": "red"
+        },
+        "description": {
+            "text": "You can use the Camera Flash by Right Clicking it",
+            "color": "green"
+        },
+        "icon": {
+            "item": "minecraft:diamond"
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "imp3": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "parent": "adventure:root"
+}

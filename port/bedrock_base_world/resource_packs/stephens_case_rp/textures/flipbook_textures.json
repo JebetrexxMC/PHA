@@ -1,0 +1,17 @@
+[
+ {
+  "flipbook_texture": "textures/stephen/block/police_siren2",
+  "atlas_tile": "st_block_police_siren2",
+  "ticks_per_frame": 15
+ },
+ {
+  "flipbook_texture": "textures/stephen/block/lantern_effects",
+  "atlas_tile": "st_block_lantern_effects",
+  "ticks_per_frame": 10
+ },
+ {
+  "flipbook_texture": "textures/stephen/block/police_siren",
+  "atlas_tile": "st_block_police_siren",
+  "ticks_per_frame": 15
+ }
+]
